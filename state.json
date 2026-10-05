@@ -1,0 +1,6313 @@
+{
+ "updatedAt": "2026-12-05T10:30:46.464Z",
+ "unavailable": [],
+ "events": [
+  {
+   "id": "mxa9uvuo-1",
+   "title": "My OpenAI Dot made a discovery without me asking",
+   "url": "https://echo.ls/dots-cwc/",
+   "sources": [
+    {
+     "id": "hackernews",
+     "rank": 2,
+     "url": "https://echo.ls/dots-cwc/",
+     "heat": "600 points"
+    }
+   ],
+   "imageChecked": true,
+   "firstSeen": "2026-12-05T10:30:46.464Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 1,
+   "heat": 12,
+   "previousHeat": null,
+   "peakSources": 1
+  },
+  {
+   "id": "mxa9uvuo-9",
+   "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+   "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+   "sources": [
+    {
+     "id": "hackernews",
+     "rank": 10,
+     "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+     "heat": "265 points"
+    }
+   ],
+   "image": "https://github.com/sethmlarson.png",
+   "imageChecked": true,
+   "firstSeen": "2026-12-05T10:30:46.464Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 1,
+   "heat": 4,
+   "previousHeat": null,
+   "peakSources": 1
+  },
+  {
+   "id": "mxa9uvuo-b",
+   "title": "Our next chapter: Thunderbird Technologies Corporation",
+   "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+   "sources": [
+    {
+     "id": "hackernews",
+     "rank": 12,
+     "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+     "heat": "224 points"
+    }
+   ],
+   "image": "https://blog.thunderbird.net/files/2026/12/blog-banner-company-name-change.jpg",
+   "imageChecked": true,
+   "firstSeen": "2026-12-05T10:30:46.464Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 1,
+   "heat": 2,
+   "previousHeat": null,
+   "peakSources": 1
+  },
+  {
+   "id": "mxa9uvuo-r",
+   "title": "一线大厂的Git规范",
+   "url": "https://juejin.cn/post/7715284568966037554",
+   "sources": [
+    {
+     "id": "juejin",
+     "rank": 5,
+     "url": "https://juejin.cn/post/7715284568966037554",
+     "heat": "290 阅读"
+    }
+   ],
+   "imageChecked": true,
+   "firstSeen": "2026-12-05T10:30:46.464Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 1,
+   "heat": 9,
+   "previousHeat": null,
+   "peakSources": 1
+  },
+  {
+   "id": "mxa9uvuo-w",
+   "title": "因 Google Ads 投流图片太暴露，险些导致谷歌包被下架",
+   "url": "https://juejin.cn/post/7714906316322422827",
+   "sources": [
+    {
+     "id": "juejin",
+     "rank": 10,
+     "url": "https://juejin.cn/post/7714906316322422827",
+     "heat": "265 阅读"
+    }
+   ],
+   "imageChecked": true,
+   "firstSeen": "2026-12-05T10:30:46.464Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 1,
+   "heat": 4,
+   "previousHeat": null,
+   "peakSources": 1
+  },
+  {
+   "id": "mxa9uvuo-x",
+   "title": "夯爆了，影视界的 Codex 来了！",
+   "url": "https://juejin.cn/post/7715272637536174131",
+   "sources": [
+    {
+     "id": "juejin",
+     "rank": 11,
+     "url": "https://juejin.cn/post/7715272637536174131",
+     "heat": "227 阅读"
+    }
+   ],
+   "imageChecked": true,
+   "firstSeen": "2026-12-05T10:30:46.464Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 1,
+   "heat": 3,
+   "previousHeat": null,
+   "peakSources": 1
+  },
+  {
+   "id": "mxa9uvuo-y",
+   "title": "我用 AI 把划词翻译软件 PopClip 给开源了",
+   "url": "https://juejin.cn/post/7714683461169414163",
+   "sources": [
+    {
+     "id": "juejin",
+     "rank": 12,
+     "url": "https://juejin.cn/post/7714683461169414163",
+     "heat": "238 阅读"
+    }
+   ],
+   "imageChecked": true,
+   "firstSeen": "2026-12-05T10:30:46.464Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 1,
+   "heat": 2,
+   "previousHeat": null,
+   "peakSources": 1
+  },
+  {
+   "id": "mxa9uvuo-z",
+   "title": "《仙剑奇侠传三：重制》游戏官宣正式立项",
+   "url": "https://www.ithome.com/1/037/518.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 1,
+     "url": "https://www.ithome.com/1/037/518.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/0fd80d92-2516-414d-883e-993b4c3061b4.jpg?x-bce-process=image/format,f_auto",
+   "imageChecked": true,
+   "firstSeen": "2026-12-05T10:30:46.464Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 1,
+   "heat": 13,
+   "previousHeat": null,
+   "peakSources": 1
+  },
+  {
+   "id": "mxa9uvuo-10",
+   "title": "全球首款：巴航工业 EATS 自动起飞系统获巴西民航局适航认证",
+   "url": "https://www.ithome.com/1/037/517.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 2,
+     "url": "https://www.ithome.com/1/037/517.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/00dfa036-9036-49f6-92a2-829b066a0677.png?x-bce-process=image/format,f_auto",
+   "imageChecked": true,
+   "firstSeen": "2026-12-05T10:30:46.464Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 1,
+   "heat": 12,
+   "previousHeat": null,
+   "peakSources": 1
+  },
+  {
+   "id": "mxa9uvuo-11",
+   "title": "浙江：到 2028 年，全省新能源汽车年产量突破 200 万辆，保持全国前三",
+   "url": "https://www.ithome.com/1/037/514.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 3,
+     "url": "https://www.ithome.com/1/037/514.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/7/ce1bf0c7-20a5-40da-9f2f-7fa683348095.jpg?x-bce-process=image/watermark,text_QUnnlJ_miJA,type_RlpMYW5UaW5nSGVpU0JHQg==,size_28,color_ffffffdd,skw_1,skc_00000051,g_7,blr_50,bls_50,x_11,y_11",
+   "imageChecked": true,
+   "firstSeen": "2026-12-05T10:30:46.464Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 1,
+   "heat": 11,
+   "previousHeat": null,
+   "peakSources": 1
+  },
+  {
+   "id": "mxa9uvuo-12",
+   "title": "阿里千问 AI 眼镜 N1 系列 OTA 1.8.0 版本推送，新增通话 / 媒体录音等",
+   "url": "https://www.ithome.com/1/037/503.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 4,
+     "url": "https://www.ithome.com/1/037/503.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/d1eb305d-6906-45cd-a6b0-5fa26a5bd179.png",
+   "imageChecked": true,
+   "firstSeen": "2026-12-05T10:30:46.464Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 1,
+   "heat": 10,
+   "previousHeat": null,
+   "peakSources": 1
+  },
+  {
+   "id": "mxa9uvuo-13",
+   "title": "十九年之约如期而至：198 元《仙剑奇侠传四：重制》定档 2027 年 5 月 28 日发售，虚幻引擎 5 完全重制",
+   "url": "https://www.ithome.com/1/037/502.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 5,
+     "url": "https://www.ithome.com/1/037/502.htm"
+    }
+   ],
+   "image": "https://img14.360buyimg.com/pop/jfs/t1/594277/26/7173/876140/6b0e5ea3F26aff888/00835dc5dc7ac748.png",
+   "imageChecked": true,
+   "firstSeen": "2026-12-05T10:30:46.464Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 1,
+   "heat": 9,
+   "previousHeat": null,
+   "peakSources": 1
+  },
+  {
+   "id": "mxa9uvuo-14",
+   "title": "OpenAI 声称攻克四维光滑庞加莱猜想，六篇论文 465 页数学证明仍待独立验证",
+   "url": "https://www.ithome.com/1/037/501.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 6,
+     "url": "https://www.ithome.com/1/037/501.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/854e300e-384a-4454-9bd8-f73908167320.jpg",
+   "imageChecked": true,
+   "firstSeen": "2026-12-05T10:30:46.464Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 1,
+   "heat": 8,
+   "previousHeat": null,
+   "peakSources": 1
+  },
+  {
+   "id": "mxa9uvuo-15",
+   "title": "特斯拉：Terafab 芯片超级工厂有望成为地球上最大的建筑",
+   "url": "https://www.ithome.com/1/037/499.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 7,
+     "url": "https://www.ithome.com/1/037/499.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/28fe6196-c220-4e8e-8946-e883c33161e0.png",
+   "imageChecked": true,
+   "firstSeen": "2026-12-05T10:30:46.464Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 1,
+   "heat": 7,
+   "previousHeat": null,
+   "peakSources": 1
+  },
+  {
+   "id": "mxa9uvuo-16",
+   "title": "豪威集团拟 84.29 亿元收购镭芯光电，上交所火速问询估值与资金安排",
+   "url": "https://www.ithome.com/1/037/498.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 8,
+     "url": "https://www.ithome.com/1/037/498.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/f32e87c6-fdf1-4101-b8a8-d9d4f5bac897.jpg",
+   "imageChecked": true,
+   "firstSeen": "2026-12-05T10:30:46.464Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 1,
+   "heat": 6,
+   "previousHeat": null,
+   "peakSources": 1
+  },
+  {
+   "id": "mxa9uvuo-17",
+   "title": "我国氢燃料电池汽车累计纯氢运行里程达 8.9 亿公里，同比增长 27%",
+   "url": "https://www.ithome.com/1/037/497.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 9,
+     "url": "https://www.ithome.com/1/037/497.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/6e0b64fb-d7b8-450f-b794-c2aae5ccbca6.jpg",
+   "imageChecked": true,
+   "firstSeen": "2026-12-05T10:30:46.464Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 1,
+   "heat": 5,
+   "previousHeat": null,
+   "peakSources": 1
+  },
+  {
+   "id": "mxa9uvuo-18",
+   "title": "消息称欧加系明年新机尺寸丰富，阔直板、2K 超高刷新屏、7 英寸超大屏通通安排",
+   "url": "https://www.ithome.com/1/037/496.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 10,
+     "url": "https://www.ithome.com/1/037/496.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/0a266b1b-55de-401a-b570-941d817fac90.png",
+   "imageChecked": true,
+   "firstSeen": "2026-12-05T10:30:46.464Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 1,
+   "heat": 4,
+   "previousHeat": null,
+   "peakSources": 1
+  },
+  {
+   "id": "mxa9uvuo-19",
+   "title": "《仙剑奇侠传四：重制》全新 PV 公开：虚幻引擎 5 完全重制",
+   "url": "https://www.ithome.com/1/037/495.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 11,
+     "url": "https://www.ithome.com/1/037/495.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/0f00206c-7f85-4105-9838-61bc67020277.jpg",
+   "imageChecked": true,
+   "firstSeen": "2026-12-05T10:30:46.464Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 1,
+   "heat": 3,
+   "previousHeat": null,
+   "peakSources": 1
+  },
+  {
+   "id": "mxa9uvuo-1a",
+   "title": "我国首台自研 4500 米级深海遥控潜水器：“海马”号水下机器人完成 1000 潜次作业任务",
+   "url": "https://www.ithome.com/1/037/491.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 12,
+     "url": "https://www.ithome.com/1/037/491.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/ec546499-e666-41ad-8df4-314e8d039361.png?x-bce-process=image/format,f_auto",
+   "imageChecked": true,
+   "firstSeen": "2026-12-05T10:30:46.464Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 1,
+   "heat": 2,
+   "previousHeat": null,
+   "peakSources": 1
+  },
+  {
+   "id": "mxa9uvuo-1b",
+   "title": "沈海高速事故大巴司机被警方控制",
+   "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E4%BA%8B%E6%95%85%E5%A4%A7%E5%B7%B4%E8%BD%A6%E5%8F%B8%E6%9C%BA%E8%A2%AB%E6%8E%A7%E5%88%B6%23",
+   "tag": "新",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 1,
+     "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E4%BA%8B%E6%95%85%E5%A4%A7%E5%B7%B4%E8%BD%A6%E5%8F%B8%E6%9C%BA%E8%A2%AB%E6%8E%A7%E5%88%B6%23",
+     "heat": "219.3万"
+    },
+    {
+     "id": "baidu",
+     "rank": 2,
+     "url": "https://m.baidu.com/s?word=%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E4%BA%8B%E6%95%85%E5%A4%A7%E5%B7%B4%E5%8F%B8%E6%9C%BA%E8%A2%AB%E8%AD%A6%E6%96%B9%E6%8E%A7%E5%88%B6&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-05T10:30:46.464Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 1,
+   "heat": 47,
+   "previousHeat": null,
+   "peakSources": 2
+  },
+  {
+   "id": "mxa9uvuo-1c",
+   "title": "VOGUE涉事编辑停职",
+   "url": "https://s.weibo.com/weibo?q=VOGUE%E6%B6%89%E4%BA%8B%E7%BC%96%E8%BE%91%E5%81%9C%E8%81%8C",
+   "tag": "热",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 2,
+     "url": "https://s.weibo.com/weibo?q=VOGUE%E6%B6%89%E4%BA%8B%E7%BC%96%E8%BE%91%E5%81%9C%E8%81%8C",
+     "heat": "212.2万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-05T10:30:46.464Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 1,
+   "heat": 12,
+   "previousHeat": null,
+   "peakSources": 1
+  },
+  {
+   "id": "mxa9uvuo-1d",
+   "title": "中国经济新动能加速汇聚",
+   "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E6%96%B0%E5%8A%A8%E8%83%BD%E5%8A%A0%E9%80%9F%E6%B1%87%E8%81%9A%23",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 3,
+     "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E6%96%B0%E5%8A%A8%E8%83%BD%E5%8A%A0%E9%80%9F%E6%B1%87%E8%81%9A%23",
+     "heat": "144.8万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-05T10:30:46.464Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 1,
+   "heat": 11,
+   "previousHeat": null,
+   "peakSources": 1
+  },
+  {
+   "id": "mxa9uvuo-1e",
+   "title": "Suk说白小纯是并肩作战的战友",
+   "url": "https://s.weibo.com/weibo?q=%23Suk%E8%AF%B4%E7%99%BD%E5%B0%8F%E7%BA%AF%E6%98%AF%E5%B9%B6%E8%82%A9%E4%BD%9C%E6%88%98%E7%9A%84%E6%88%98%E5%8F%8B%23",
+   "tag": "新",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 4,
+     "url": "https://s.weibo.com/weibo?q=%23Suk%E8%AF%B4%E7%99%BD%E5%B0%8F%E7%BA%AF%E6%98%AF%E5%B9%B6%E8%82%A9%E4%BD%9C%E6%88%98%E7%9A%84%E6%88%98%E5%8F%8B%23",
+     "heat": "138.1万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-05T10:30:46.464Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 1,
+   "heat": 10,
+   "previousHeat": null,
+   "peakSources": 1
+  },
+  {
+   "id": "mxa9uvuo-1f",
+   "title": "沈海隧道事故多位司机发声",
+   "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E6%B5%B7%E9%9A%A7%E9%81%93%E4%BA%8B%E6%95%85%E5%A4%9A%E4%BD%8D%E5%8F%B8%E6%9C%BA%E5%8F%91%E5%A3%B0%23",
+   "tag": "新",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 5,
+     "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E6%B5%B7%E9%9A%A7%E9%81%93%E4%BA%8B%E6%95%85%E5%A4%9A%E4%BD%8D%E5%8F%B8%E6%9C%BA%E5%8F%91%E5%A3%B0%23",
+     "heat": "136.7万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-05T10:30:46.464Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 1,
+   "heat": 9,
+   "previousHeat": null,
+   "peakSources": 1
+  },
+  {
+   "id": "mxa9uvuo-1g",
+   "title": "张凌赫田曦薇没坐一起",
+   "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E5%87%8C%E8%B5%AB%E7%94%B0%E6%9B%A6%E8%96%87%E6%B2%A1%E5%9D%90%E4%B8%80%E8%B5%B7%23",
+   "tag": "新",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 6,
+     "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E5%87%8C%E8%B5%AB%E7%94%B0%E6%9B%A6%E8%96%87%E6%B2%A1%E5%9D%90%E4%B8%80%E8%B5%B7%23",
+     "heat": "129.7万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-05T10:30:46.464Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 1,
+   "heat": 8,
+   "previousHeat": null,
+   "peakSources": 1
+  },
+  {
+   "id": "mxa9uvuo-1h",
+   "title": "曝尖叫之夜红毯顺序",
+   "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C%E7%BA%A2%E6%AF%AF%E9%A1%BA%E5%BA%8F%23",
+   "tag": "新",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 7,
+     "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C%E7%BA%A2%E6%AF%AF%E9%A1%BA%E5%BA%8F%23",
+     "heat": "125.7万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-05T10:30:46.464Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 1,
+   "heat": 7,
+   "previousHeat": null,
+   "peakSources": 1
+  },
+  {
+   "id": "mxa9uvuo-1i",
+   "title": "沈海事故幸存者称想下车被司机拒绝",
+   "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E6%B5%B7%E4%BA%8B%E6%95%85%E5%B9%B8%E5%AD%98%E8%80%85%E7%A7%B0%E6%83%B3%E4%B8%8B%E8%BD%A6%E8%A2%AB%E5%8F%B8%E6%9C%BA%E6%8B%92%E7%BB%9D%23",
+   "tag": "新",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 8,
+     "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E6%B5%B7%E4%BA%8B%E6%95%85%E5%B9%B8%E5%AD%98%E8%80%85%E7%A7%B0%E6%83%B3%E4%B8%8B%E8%BD%A6%E8%A2%AB%E5%8F%B8%E6%9C%BA%E6%8B%92%E7%BB%9D%23",
+     "heat": "118.6万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-05T10:30:46.464Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 1,
+   "heat": 6,
+   "previousHeat": null,
+   "peakSources": 1
+  },
+  {
+   "id": "mxa9uvuo-1j",
+   "title": "沈海高速隧道事故5人被控制",
+   "url": "https://m.baidu.com/s?word=%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E9%9A%A7%E9%81%93%E4%BA%8B%E6%95%855%E4%BA%BA%E8%A2%AB%E6%8E%A7%E5%88%B6&sa=fyb_news",
+   "tag": "新",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 9,
+     "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E9%9A%A7%E9%81%93%E4%BA%8B%E6%95%855%E4%BA%BA%E8%A2%AB%E6%8E%A7%E5%88%B6%23",
+     "heat": "113.9万"
+    },
+    {
+     "id": "baidu",
+     "rank": 7,
+     "url": "https://m.baidu.com/s?word=%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E9%9A%A7%E9%81%93%E4%BA%8B%E6%95%855%E4%BA%BA%E8%A2%AB%E6%8E%A7%E5%88%B6&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-05T10:30:46.464Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 1,
+   "heat": 21,
+   "previousHeat": null,
+   "peakSources": 2
+  },
+  {
+   "id": "mxa9uvuo-1k",
+   "title": "网传尖叫之夜座位",
+   "url": "https://s.weibo.com/weibo?q=%23%E7%BD%91%E4%BC%A0%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C%E5%BA%A7%E4%BD%8D%23",
+   "tag": "新",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 10,
+     "url": "https://s.weibo.com/weibo?q=%23%E7%BD%91%E4%BC%A0%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C%E5%BA%A7%E4%BD%8D%23",
+     "heat": "61.4万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-05T10:30:46.464Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 1,
+   "heat": 4,
+   "previousHeat": null,
+   "peakSources": 1
+  },
+  {
+   "id": "mxa9uvuo-1l",
+   "title": "Suk怒怼绝交粉",
+   "url": "https://s.weibo.com/weibo?q=%23Suk%E6%80%92%E6%80%BC%E7%BB%9D%E4%BA%A4%E7%B2%89%23",
+   "tag": "新",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 11,
+     "url": "https://s.weibo.com/weibo?q=%23Suk%E6%80%92%E6%80%BC%E7%BB%9D%E4%BA%A4%E7%B2%89%23",
+     "heat": "61.3万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-05T10:30:46.464Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 1,
+   "heat": 3,
+   "previousHeat": null,
+   "peakSources": 1
+  },
+  {
+   "id": "mxa9uvuo-1m",
+   "title": "马斯克回应中国厨师纽约地铁被打死",
+   "url": "https://s.weibo.com/weibo?q=%E9%A9%AC%E6%96%AF%E5%85%8B%E5%9B%9E%E5%BA%94%E4%B8%AD%E5%9B%BD%E5%8E%A8%E5%B8%88%E7%BA%BD%E7%BA%A6%E5%9C%B0%E9%93%81%E8%A2%AB%E6%89%93%E6%AD%BB",
+   "tag": "热",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 12,
+     "url": "https://s.weibo.com/weibo?q=%E9%A9%AC%E6%96%AF%E5%85%8B%E5%9B%9E%E5%BA%94%E4%B8%AD%E5%9B%BD%E5%8E%A8%E5%B8%88%E7%BA%BD%E7%BA%A6%E5%9C%B0%E9%93%81%E8%A2%AB%E6%89%93%E6%AD%BB",
+     "heat": "61.1万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-05T10:30:46.464Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 1,
+   "heat": 2,
+   "previousHeat": null,
+   "peakSources": 1
+  },
+  {
+   "id": "mxa9uvuo-1n",
+   "title": "“人民的苹果”映照为民初心",
+   "url": "https://m.baidu.com/s?word=%E2%80%9C%E4%BA%BA%E6%B0%91%E7%9A%84%E8%8B%B9%E6%9E%9C%E2%80%9D%E6%98%A0%E7%85%A7%E4%B8%BA%E6%B0%91%E5%88%9D%E5%BF%83&sa=fyb_news",
+   "tag": "置顶",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 1,
+     "url": "https://m.baidu.com/s?word=%E2%80%9C%E4%BA%BA%E6%B0%91%E7%9A%84%E8%8B%B9%E6%9E%9C%E2%80%9D%E6%98%A0%E7%85%A7%E4%B8%BA%E6%B0%91%E5%88%9D%E5%BF%83&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-05T10:30:46.464Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 1,
+   "heat": 13,
+   "previousHeat": null,
+   "peakSources": 1
+  },
+  {
+   "id": "mxa9uvuo-1o",
+   "title": "比尔盖茨炮轰马斯克",
+   "url": "https://m.baidu.com/s?word=%E6%AF%94%E5%B0%94%E7%9B%96%E8%8C%A8%E7%82%AE%E8%BD%B0%E9%A9%AC%E6%96%AF%E5%85%8B&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 3,
+     "url": "https://m.baidu.com/s?word=%E6%AF%94%E5%B0%94%E7%9B%96%E8%8C%A8%E7%82%AE%E8%BD%B0%E9%A9%AC%E6%96%AF%E5%85%8B&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-05T10:30:46.464Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 1,
+   "heat": 11,
+   "previousHeat": null,
+   "peakSources": 1
+  },
+  {
+   "id": "mxa9uvuo-1p",
+   "title": "老产业闯出“新赛道”",
+   "url": "https://m.baidu.com/s?word=%E8%80%81%E4%BA%A7%E4%B8%9A%E9%97%AF%E5%87%BA%E2%80%9C%E6%96%B0%E8%B5%9B%E9%81%93%E2%80%9D&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 4,
+     "url": "https://m.baidu.com/s?word=%E8%80%81%E4%BA%A7%E4%B8%9A%E9%97%AF%E5%87%BA%E2%80%9C%E6%96%B0%E8%B5%9B%E9%81%93%E2%80%9D&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-05T10:30:46.464Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 1,
+   "heat": 10,
+   "previousHeat": null,
+   "peakSources": 1
+  },
+  {
+   "id": "mxa9uvuo-1q",
+   "title": "目击者称隧道起火事故后回想十分自责",
+   "url": "https://m.baidu.com/s?word=%E7%9B%AE%E5%87%BB%E8%80%85%E7%A7%B0%E9%9A%A7%E9%81%93%E8%B5%B7%E7%81%AB%E4%BA%8B%E6%95%85%E5%90%8E%E5%9B%9E%E6%83%B3%E5%8D%81%E5%88%86%E8%87%AA%E8%B4%A3&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 5,
+     "url": "https://m.baidu.com/s?word=%E7%9B%AE%E5%87%BB%E8%80%85%E7%A7%B0%E9%9A%A7%E9%81%93%E8%B5%B7%E7%81%AB%E4%BA%8B%E6%95%85%E5%90%8E%E5%9B%9E%E6%83%B3%E5%8D%81%E5%88%86%E8%87%AA%E8%B4%A3&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-05T10:30:46.464Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 1,
+   "heat": 9,
+   "previousHeat": null,
+   "peakSources": 1
+  },
+  {
+   "id": "mxa9uvuo-1r",
+   "title": "VOGUE：员工张某某被停职",
+   "url": "https://m.baidu.com/s?word=VOGUE%EF%BC%9A%E5%91%98%E5%B7%A5%E5%BC%A0%E6%9F%90%E6%9F%90%E8%A2%AB%E5%81%9C%E8%81%8C&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 6,
+     "url": "https://m.baidu.com/s?word=VOGUE%EF%BC%9A%E5%91%98%E5%B7%A5%E5%BC%A0%E6%9F%90%E6%9F%90%E8%A2%AB%E5%81%9C%E8%81%8C&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-05T10:30:46.464Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 1,
+   "heat": 8,
+   "previousHeat": null,
+   "peakSources": 1
+  },
+  {
+   "id": "mxa9uvuo-1s",
+   "title": "陆军特战队超萌小摩托全网求同款",
+   "url": "https://m.baidu.com/s?word=%E9%99%86%E5%86%9B%E7%89%B9%E6%88%98%E9%98%9F%E8%B6%85%E8%90%8C%E5%B0%8F%E6%91%A9%E6%89%98%E5%85%A8%E7%BD%91%E6%B1%82%E5%90%8C%E6%AC%BE&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 8,
+     "url": "https://m.baidu.com/s?word=%E9%99%86%E5%86%9B%E7%89%B9%E6%88%98%E9%98%9F%E8%B6%85%E8%90%8C%E5%B0%8F%E6%91%A9%E6%89%98%E5%85%A8%E7%BD%91%E6%B1%82%E5%90%8C%E6%AC%BE&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-05T10:30:46.464Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 1,
+   "heat": 6,
+   "previousHeat": null,
+   "peakSources": 1
+  },
+  {
+   "id": "mxa9uvuo-1t",
+   "title": "混团世界杯：国乒vs德国",
+   "url": "https://m.baidu.com/s?word=%E6%B7%B7%E5%9B%A2%E4%B8%96%E7%95%8C%E6%9D%AF%EF%BC%9A%E5%9B%BD%E4%B9%92vs%E5%BE%B7%E5%9B%BD&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 9,
+     "url": "https://m.baidu.com/s?word=%E6%B7%B7%E5%9B%A2%E4%B8%96%E7%95%8C%E6%9D%AF%EF%BC%9A%E5%9B%BD%E4%B9%92vs%E5%BE%B7%E5%9B%BD&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-05T10:30:46.464Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 1,
+   "heat": 5,
+   "previousHeat": null,
+   "peakSources": 1
+  },
+  {
+   "id": "mxa9uvuo-1u",
+   "title": "南京博物院院长王奇志被免职",
+   "url": "https://m.baidu.com/s?word=%E5%8D%97%E4%BA%AC%E5%8D%9A%E7%89%A9%E9%99%A2%E9%99%A2%E9%95%BF%E7%8E%8B%E5%A5%87%E5%BF%97%E8%A2%AB%E5%85%8D%E8%81%8C&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 10,
+     "url": "https://m.baidu.com/s?word=%E5%8D%97%E4%BA%AC%E5%8D%9A%E7%89%A9%E9%99%A2%E9%99%A2%E9%95%BF%E7%8E%8B%E5%A5%87%E5%BF%97%E8%A2%AB%E5%85%8D%E8%81%8C&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-05T10:30:46.464Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 1,
+   "heat": 4,
+   "previousHeat": null,
+   "peakSources": 1
+  },
+  {
+   "id": "mxa9uvuo-1v",
+   "title": "娜扎被裙子勒红了",
+   "url": "https://m.baidu.com/s?word=%E5%A8%9C%E6%89%8E%E8%A2%AB%E8%A3%99%E5%AD%90%E5%8B%92%E7%BA%A2%E4%BA%86&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 11,
+     "url": "https://m.baidu.com/s?word=%E5%A8%9C%E6%89%8E%E8%A2%AB%E8%A3%99%E5%AD%90%E5%8B%92%E7%BA%A2%E4%BA%86&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-05T10:30:46.464Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 1,
+   "heat": 3,
+   "previousHeat": null,
+   "peakSources": 1
+  },
+  {
+   "id": "mxa9uvuo-1w",
+   "title": "日常接触购物小票会致癌？谣言",
+   "url": "https://m.baidu.com/s?word=%E6%97%A5%E5%B8%B8%E6%8E%A5%E8%A7%A6%E8%B4%AD%E7%89%A9%E5%B0%8F%E7%A5%A8%E4%BC%9A%E8%87%B4%E7%99%8C%EF%BC%9F%E8%B0%A3%E8%A8%80&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 12,
+     "url": "https://m.baidu.com/s?word=%E6%97%A5%E5%B8%B8%E6%8E%A5%E8%A7%A6%E8%B4%AD%E7%89%A9%E5%B0%8F%E7%A5%A8%E4%BC%9A%E8%87%B4%E7%99%8C%EF%BC%9F%E8%B0%A3%E8%A8%80&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-05T10:30:46.464Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 1,
+   "heat": 2,
+   "previousHeat": null,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9rle1k-1",
+   "title": "Intellectual Debt After Generative AI",
+   "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+   "sources": [
+    {
+     "id": "hackernews",
+     "rank": 3,
+     "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+     "heat": "586 points"
+    }
+   ],
+   "image": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
+   "imageChecked": true,
+   "firstSeen": "2026-12-05T01:59:30.392Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 2,
+   "heat": 12,
+   "previousHeat": 12,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9rle1k-3",
+   "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+   "url": "https://cleanyour.tv",
+   "sources": [
+    {
+     "id": "hackernews",
+     "rank": 4,
+     "url": "https://cleanyour.tv",
+     "heat": "521 points"
+    }
+   ],
+   "image": "https://cleanyour.tv/docs/og.png",
+   "imageChecked": true,
+   "firstSeen": "2026-12-05T01:59:30.392Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 2,
+   "heat": 11,
+   "previousHeat": 10,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9rle1k-4",
+   "title": "Into which trinitarian heresy hath ye fallen?",
+   "url": "https://blesswrong.com",
+   "sources": [
+    {
+     "id": "hackernews",
+     "rank": 5,
+     "url": "https://blesswrong.com",
+     "heat": "491 points"
+    }
+   ],
+   "image": "https://heresy.rachelshu.com/og.jpg",
+   "imageChecked": true,
+   "firstSeen": "2026-12-05T01:59:30.392Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 2,
+   "heat": 10,
+   "previousHeat": 9,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9rle1k-9",
+   "title": "I just heard from a reliable source that ECC P-256 was broken",
+   "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+   "sources": [
+    {
+     "id": "hackernews",
+     "rank": 6,
+     "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+     "heat": "436 points"
+    }
+   ],
+   "image": "https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png",
+   "imageChecked": true,
+   "firstSeen": "2026-12-05T01:59:30.392Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 2,
+   "heat": 9,
+   "previousHeat": 4,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9rle1k-6",
+   "title": "Claude still falls for old jailbreak exploits",
+   "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+   "sources": [
+    {
+     "id": "hackernews",
+     "rank": 7,
+     "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+     "heat": "369 points"
+    }
+   ],
+   "image": "https://spectrum.ieee.org/media-library/image.jpg?id=68770548&width=1200&height=600&coordinates=0%2C250%2C0%2C250",
+   "imageChecked": true,
+   "firstSeen": "2026-12-05T01:59:30.392Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 2,
+   "heat": 8,
+   "previousHeat": 7,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9rle1k-a",
+   "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+   "url": "https://github.com/weavon/weavon",
+   "sources": [
+    {
+     "id": "hackernews",
+     "rank": 9,
+     "url": "https://github.com/weavon/weavon",
+     "heat": "300 points"
+    }
+   ],
+   "image": "https://repository-images.githubusercontent.com/1451867290/71429674-55da-4630-a09d-e4aca77c5271",
+   "imageChecked": true,
+   "firstSeen": "2026-12-05T01:59:30.392Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 2,
+   "heat": 6,
+   "previousHeat": 3,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9rle1k-b",
+   "title": "Rare books destroyed in truck crash, upending Oakland man's future",
+   "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+   "sources": [
+    {
+     "id": "hackernews",
+     "rank": 11,
+     "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+     "heat": "252 points"
+    }
+   ],
+   "image": "https://oaklandside.org/wp-content/uploads/2026/11/large-ToddPratum_Bookseller-2.jpg",
+   "imageChecked": true,
+   "firstSeen": "2026-12-05T01:59:30.392Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 2,
+   "heat": 4,
+   "previousHeat": 2,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9rle1k-i",
+   "title": "BitterSecurity / Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "blurb": "Autonomous Hacking Agent for Red Team",
+   "tag": "Python",
+   "sources": [
+    {
+     "id": "github",
+     "rank": 7,
+     "url": "https://github.com/BitterSecurity/Decepticon",
+     "heat": "28 stars today"
+    }
+   ],
+   "image": "https://opengraph.githubassets.com/6d377f4e569dc97e60d6b3365a38550d5d8f217d5a9bc9640c6d23374da7e836/BitterSecurity/Decepticon",
+   "imageChecked": true,
+   "firstSeen": "2026-12-05T01:59:30.392Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 2,
+   "heat": 8,
+   "previousHeat": 7,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9rle1k-x",
+   "title": "Anthropic 和 OpenAI 同时宣布：放慢下一代模型的训练",
+   "url": "https://juejin.cn/post/7714488902112182323",
+   "sources": [
+    {
+     "id": "juejin",
+     "rank": 11,
+     "url": "https://juejin.cn/post/7714488902112182323",
+     "heat": "325 阅读"
+    }
+   ],
+   "imageChecked": true,
+   "firstSeen": "2026-12-05T01:59:30.392Z",
+   "lastSeen": "2026-12-05T01:59:30.392Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 3,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9rle1k-y",
+   "title": "我把本地大模型塞进一台 12G 显存的笔记本，顺手把 localhost 焊死了",
+   "url": "https://juejin.cn/post/7714236869894078515",
+   "sources": [
+    {
+     "id": "juejin",
+     "rank": 12,
+     "url": "https://juejin.cn/post/7714236869894078515",
+     "heat": "248 阅读"
+    }
+   ],
+   "imageChecked": true,
+   "firstSeen": "2026-12-05T01:59:30.392Z",
+   "lastSeen": "2026-12-05T01:59:30.392Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 2,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9rle1k-z",
+   "title": "特斯拉股东大会现场观众呼吁暂缓停产 Cybertruck，马斯克松口“到时候再看”",
+   "url": "https://www.ithome.com/1/037/363.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 1,
+     "url": "https://www.ithome.com/1/037/363.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/11/66b00f41-ce51-49ff-ad38-32ea230500dd.jpg",
+   "imageChecked": true,
+   "firstSeen": "2026-12-05T01:59:30.392Z",
+   "lastSeen": "2026-12-05T01:59:30.392Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 13,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9rle1k-10",
+   "title": "苏姿丰当场向魏哲家要晶圆，AMD 承诺协助台积电美国新厂满产",
+   "url": "https://www.ithome.com/1/037/362.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 2,
+     "url": "https://www.ithome.com/1/037/362.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/b39a0897-ee51-4670-8b3d-cc6dbd258f7a.jpg",
+   "imageChecked": true,
+   "firstSeen": "2026-12-05T01:59:30.392Z",
+   "lastSeen": "2026-12-05T01:59:30.392Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 12,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9rle1k-11",
+   "title": "今年供应超 1 亿颗尖端芯片，库克称苹果是台积电美国工厂首个也是最大客户",
+   "url": "https://www.ithome.com/1/037/361.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 3,
+     "url": "https://www.ithome.com/1/037/361.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/60800ef5-9bda-425d-9454-30e7cca83d7e.jpg",
+   "imageChecked": true,
+   "firstSeen": "2026-12-05T01:59:30.392Z",
+   "lastSeen": "2026-12-05T01:59:30.392Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 11,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9rle1k-12",
+   "title": "比尔 · 盖茨警告美国国会：AI 或使大规模生物恐怖袭击成为可能",
+   "url": "https://www.ithome.com/1/037/359.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 4,
+     "url": "https://www.ithome.com/1/037/359.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/8/1e195bb1-abae-442f-91b7-513513573f36.jpg",
+   "imageChecked": true,
+   "firstSeen": "2026-12-05T01:59:30.392Z",
+   "lastSeen": "2026-12-05T01:59:30.392Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 10,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9rle1k-13",
+   "title": "“美国史上最大的单笔工业投资”：台积电美国第五座芯片厂动工",
+   "url": "https://www.ithome.com/1/037/358.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 5,
+     "url": "https://www.ithome.com/1/037/358.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/fca8eeb4-49ce-4738-9ee4-192fa9423cf5.png",
+   "imageChecked": true,
+   "firstSeen": "2026-12-05T01:59:30.392Z",
+   "lastSeen": "2026-12-05T01:59:30.392Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 9,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9rle1k-14",
+   "title": "国际领先！全球最快的中国高铁列车 CR450 完成设计定型",
+   "url": "https://www.ithome.com/1/037/357.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 6,
+     "url": "https://www.ithome.com/1/037/357.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2024/12/fae72aeb-2e6c-4d23-aca7-7aee293b91c3.png",
+   "imageChecked": true,
+   "firstSeen": "2026-12-05T01:59:30.392Z",
+   "lastSeen": "2026-12-05T01:59:30.392Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 8,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9rle1k-15",
+   "title": "目标本地运行 1000 亿参数模型，高通正为手机 / 平板酝酿专用 AI 协处理器",
+   "url": "https://www.ithome.com/1/037/356.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 7,
+     "url": "https://www.ithome.com/1/037/356.htm"
+    }
+   ],
+   "imageChecked": true,
+   "firstSeen": "2026-12-05T01:59:30.392Z",
+   "lastSeen": "2026-12-05T01:59:30.392Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 7,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9rle1k-16",
+   "title": "戴尔创始人迈克尔 · 戴尔：从业 40 年，马斯克是我遇到过最难搞的客户",
+   "url": "https://www.ithome.com/1/037/355.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 8,
+     "url": "https://www.ithome.com/1/037/355.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/9849f4cc-618b-4f41-8fba-30080ab2c7ac.png",
+   "imageChecked": true,
+   "firstSeen": "2026-12-05T01:59:30.392Z",
+   "lastSeen": "2026-12-05T01:59:30.392Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 6,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9rle1k-17",
+   "title": "采埃孚加热安全带启动量产：挂挡后即可自动升温至 36-40℃",
+   "url": "https://www.ithome.com/1/037/353.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 9,
+     "url": "https://www.ithome.com/1/037/353.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/b0a9b963-b213-4c02-a3b7-c73b9ea7592f.png",
+   "imageChecked": true,
+   "firstSeen": "2026-12-05T01:59:30.392Z",
+   "lastSeen": "2026-12-05T01:59:30.392Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 5,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9rle1k-18",
+   "title": "美国得州退休教师巧用苹果 AirTag 追踪，协助警方破获捐赠物资盗窃案",
+   "url": "https://www.ithome.com/1/037/352.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 10,
+     "url": "https://www.ithome.com/1/037/352.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/e302736a-a7e1-4288-871d-c09d0b2c8aa4.jpg",
+   "imageChecked": true,
+   "firstSeen": "2026-12-05T01:59:30.392Z",
+   "lastSeen": "2026-12-05T01:59:30.392Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 4,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9rle1k-19",
+   "title": "瑞银报告：2026 全球亿万富豪首破 3000 人，财富飙升至 19.7 万亿美元创新高",
+   "url": "https://www.ithome.com/1/037/351.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 11,
+     "url": "https://www.ithome.com/1/037/351.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/3731e765-d238-4270-86fe-be016953f76e.jpg?x-bce-process=image/format,f_auto",
+   "imageChecked": true,
+   "firstSeen": "2026-12-05T01:59:30.392Z",
+   "lastSeen": "2026-12-05T01:59:30.392Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 3,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9rle1k-1a",
+   "title": "《绝地求生》创始人 Brendan Greene 工作室 PlayerUnknown 申请破产，去年亏损超千万欧元",
+   "url": "https://www.ithome.com/1/037/350.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 12,
+     "url": "https://www.ithome.com/1/037/350.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/8f4645ae-c5f4-41b7-9f51-407ecf4a658e.jpg",
+   "imageChecked": true,
+   "firstSeen": "2026-12-05T01:59:30.392Z",
+   "lastSeen": "2026-12-05T01:59:30.392Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 2,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9rle1k-1b",
+   "title": "沈海高速一隧道发生事故致22死",
+   "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E4%B8%80%E9%9A%A7%E9%81%93%E5%8F%91%E7%94%9F%E4%BA%8B%E6%95%85%E8%87%B422%E6%AD%BB%23",
+   "tag": "新",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 1,
+     "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E4%B8%80%E9%9A%A7%E9%81%93%E5%8F%91%E7%94%9F%E4%BA%8B%E6%95%85%E8%87%B422%E6%AD%BB%23",
+     "heat": "521.3万"
+    },
+    {
+     "id": "baidu",
+     "rank": 5,
+     "url": "https://m.baidu.com/s?word=%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E4%B8%80%E9%9A%A7%E9%81%93%E5%8F%91%E7%94%9F%E4%BA%8B%E6%95%85%E8%87%B422%E6%AD%BB&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-05T01:59:30.392Z",
+   "lastSeen": "2026-12-05T01:59:30.392Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 41,
+   "peakSources": 2
+  },
+  {
+   "id": "mx9rle1k-1c",
+   "title": "4岁男孩被姐姐踢中腹部意外发现肿瘤",
+   "url": "https://s.weibo.com/weibo?q=%234%E5%B2%81%E7%94%B7%E5%AD%A9%E8%A2%AB%E5%A7%90%E5%A7%90%E8%B8%A2%E4%B8%AD%E8%85%B9%E9%83%A8%E6%84%8F%E5%A4%96%E5%8F%91%E7%8E%B0%E8%82%BF%E7%98%A4%23",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 2,
+     "url": "https://s.weibo.com/weibo?q=%234%E5%B2%81%E7%94%B7%E5%AD%A9%E8%A2%AB%E5%A7%90%E5%A7%90%E8%B8%A2%E4%B8%AD%E8%85%B9%E9%83%A8%E6%84%8F%E5%A4%96%E5%8F%91%E7%8E%B0%E8%82%BF%E7%98%A4%23",
+     "heat": "135.0万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-05T01:59:30.392Z",
+   "lastSeen": "2026-12-05T01:59:30.392Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 12,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9rle1k-1d",
+   "title": "探访海南热带雨林国家公园",
+   "url": "https://s.weibo.com/weibo?q=%23%E6%8E%A2%E8%AE%BF%E6%B5%B7%E5%8D%97%E7%83%AD%E5%B8%A6%E9%9B%A8%E6%9E%97%E5%9B%BD%E5%AE%B6%E5%85%AC%E5%9B%AD%23",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 3,
+     "url": "https://s.weibo.com/weibo?q=%23%E6%8E%A2%E8%AE%BF%E6%B5%B7%E5%8D%97%E7%83%AD%E5%B8%A6%E9%9B%A8%E6%9E%97%E5%9B%BD%E5%AE%B6%E5%85%AC%E5%9B%AD%23",
+     "heat": "103.6万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-05T01:59:30.392Z",
+   "lastSeen": "2026-12-05T01:59:30.392Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 11,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9rle1k-1g",
+   "title": "华人厨师遭美未成年围殴身亡",
+   "url": "https://s.weibo.com/weibo?q=%23%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E9%81%AD%E7%BE%8E%E6%9C%AA%E6%88%90%E5%B9%B4%E5%9B%B4%E6%AE%B4%E8%BA%AB%E4%BA%A1%23",
+   "tag": "新",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 6,
+     "url": "https://s.weibo.com/weibo?q=%23%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E9%81%AD%E7%BE%8E%E6%9C%AA%E6%88%90%E5%B9%B4%E5%9B%B4%E6%AE%B4%E8%BA%AB%E4%BA%A1%23",
+     "heat": "45.0万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-05T01:59:30.392Z",
+   "lastSeen": "2026-12-05T01:59:30.392Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 8,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9rle1k-1h",
+   "title": "歼35A当着全场记者的镜头隐身消失",
+   "url": "https://m.baidu.com/s?word=%E6%AD%BC-35A%E5%BD%93%E7%9D%80%E5%85%A8%E5%9C%BA%E8%AE%B0%E8%80%85%E7%9A%84%E9%95%9C%E5%A4%B4%E9%9A%90%E8%BA%AB%E6%B6%88%E5%A4%B1&sa=fyb_news",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 7,
+     "url": "https://s.weibo.com/weibo?q=%23%E6%AD%BC35A%E5%BD%93%E7%9D%80%E5%85%A8%E5%9C%BA%E8%AE%B0%E8%80%85%E7%9A%84%E9%95%9C%E5%A4%B4%E9%9A%90%E8%BA%AB%E6%B6%88%E5%A4%B1%23",
+     "heat": "42.8万"
+    },
+    {
+     "id": "baidu",
+     "rank": 2,
+     "url": "https://m.baidu.com/s?word=%E6%AD%BC-35A%E5%BD%93%E7%9D%80%E5%85%A8%E5%9C%BA%E8%AE%B0%E8%80%85%E7%9A%84%E9%95%9C%E5%A4%B4%E9%9A%90%E8%BA%AB%E6%B6%88%E5%A4%B1&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-05T01:59:30.392Z",
+   "lastSeen": "2026-12-05T01:59:30.392Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 35,
+   "peakSources": 2
+  },
+  {
+   "id": "mx9rle1k-1i",
+   "title": "马思纯戴浴帽吃火锅",
+   "url": "https://s.weibo.com/weibo?q=%23%E9%A9%AC%E6%80%9D%E7%BA%AF%E6%88%B4%E6%B5%B4%E5%B8%BD%E5%90%83%E7%81%AB%E9%94%85%23",
+   "tag": "新",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 8,
+     "url": "https://s.weibo.com/weibo?q=%23%E9%A9%AC%E6%80%9D%E7%BA%AF%E6%88%B4%E6%B5%B4%E5%B8%BD%E5%90%83%E7%81%AB%E9%94%85%23",
+     "heat": "27.4万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-05T01:59:30.392Z",
+   "lastSeen": "2026-12-05T01:59:30.392Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 6,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9rle1k-1k",
+   "title": "特斯拉FSD多版本实测体验",
+   "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%96%AF%E6%8B%89FSD%E5%A4%9A%E7%89%88%E6%9C%AC%E5%AE%9E%E6%B5%8B%E4%BD%93%E9%AA%8C",
+   "tag": "新",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 10,
+     "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%96%AF%E6%8B%89FSD%E5%A4%9A%E7%89%88%E6%9C%AC%E5%AE%9E%E6%B5%8B%E4%BD%93%E9%AA%8C",
+     "heat": "25.4万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-05T01:59:30.392Z",
+   "lastSeen": "2026-12-05T01:59:30.392Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 4,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9rle1k-1l",
+   "title": "特斯拉FSD入华 智驾对比升温",
+   "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%96%AF%E6%8B%89FSD%E5%85%A5%E5%8D%8E%20%E6%99%BA%E9%A9%BE%E5%AF%B9%E6%AF%94%E5%8D%87%E6%B8%A9",
+   "tag": "新",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 11,
+     "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%96%AF%E6%8B%89FSD%E5%85%A5%E5%8D%8E%20%E6%99%BA%E9%A9%BE%E5%AF%B9%E6%AF%94%E5%8D%87%E6%B8%A9",
+     "heat": "25.2万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-05T01:59:30.392Z",
+   "lastSeen": "2026-12-05T01:59:30.392Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 3,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9rle1k-1m",
+   "title": "黄仁勋又危了",
+   "url": "https://s.weibo.com/weibo?q=%23%E9%BB%84%E4%BB%81%E5%8B%8B%E5%8F%88%E5%8D%B1%E4%BA%86%23",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 12,
+     "url": "https://s.weibo.com/weibo?q=%23%E9%BB%84%E4%BB%81%E5%8B%8B%E5%8F%88%E5%8D%B1%E4%BA%86%23",
+     "heat": "24.9万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-05T01:59:30.392Z",
+   "lastSeen": "2026-12-05T01:59:30.392Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 2,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9rle1k-1o",
+   "title": "海军三型主战舰艇抵达珠海",
+   "url": "https://m.baidu.com/s?word=%E6%B5%B7%E5%86%9B%E4%B8%89%E5%9E%8B%E4%B8%BB%E6%88%98%E8%88%B0%E8%89%87%E6%8A%B5%E8%BE%BE%E7%8F%A0%E6%B5%B7&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 3,
+     "url": "https://m.baidu.com/s?word=%E6%B5%B7%E5%86%9B%E4%B8%89%E5%9E%8B%E4%B8%BB%E6%88%98%E8%88%B0%E8%89%87%E6%8A%B5%E8%BE%BE%E7%8F%A0%E6%B5%B7&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-05T01:59:30.392Z",
+   "lastSeen": "2026-12-05T01:59:30.392Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 11,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9rle1k-1q",
+   "title": "村民捡到长着猴脸的幼鸟",
+   "url": "https://m.baidu.com/s?word=%E6%9D%91%E6%B0%91%E6%8D%A1%E5%88%B0%E9%95%BF%E7%9D%80%E7%8C%B4%E8%84%B8%E7%9A%84%E5%B9%BC%E9%B8%9F&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 6,
+     "url": "https://m.baidu.com/s?word=%E6%9D%91%E6%B0%91%E6%8D%A1%E5%88%B0%E9%95%BF%E7%9D%80%E7%8C%B4%E8%84%B8%E7%9A%84%E5%B9%BC%E9%B8%9F&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-05T01:59:30.392Z",
+   "lastSeen": "2026-12-05T01:59:30.392Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 8,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9rle1k-1r",
+   "title": "055型导弹驱逐舰上新啦",
+   "url": "https://m.baidu.com/s?word=055%E5%9E%8B%E5%AF%BC%E5%BC%B9%E9%A9%B1%E9%80%90%E8%88%B0%E4%B8%8A%E6%96%B0%E5%95%A6&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 8,
+     "url": "https://m.baidu.com/s?word=055%E5%9E%8B%E5%AF%BC%E5%BC%B9%E9%A9%B1%E9%80%90%E8%88%B0%E4%B8%8A%E6%96%B0%E5%95%A6&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-05T01:59:30.392Z",
+   "lastSeen": "2026-12-05T01:59:30.392Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 6,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9rle1k-1s",
+   "title": "高圆圆：这么近这么亲 周末到天津",
+   "url": "https://m.baidu.com/s?word=%E9%AB%98%E5%9C%86%E5%9C%86%EF%BC%9A%E8%BF%99%E4%B9%88%E8%BF%91%E8%BF%99%E4%B9%88%E4%BA%B2+%E5%91%A8%E6%9C%AB%E5%88%B0%E5%A4%A9%E6%B4%A5&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 9,
+     "url": "https://m.baidu.com/s?word=%E9%AB%98%E5%9C%86%E5%9C%86%EF%BC%9A%E8%BF%99%E4%B9%88%E8%BF%91%E8%BF%99%E4%B9%88%E4%BA%B2+%E5%91%A8%E6%9C%AB%E5%88%B0%E5%A4%A9%E6%B4%A5&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-05T01:59:30.392Z",
+   "lastSeen": "2026-12-05T01:59:30.392Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 5,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9rle1k-1t",
+   "title": "妈妈以后两眼一睁就是包饺子",
+   "url": "https://m.baidu.com/s?word=%E5%A6%88%E5%A6%88%E4%BB%A5%E5%90%8E%E4%B8%A4%E7%9C%BC%E4%B8%80%E7%9D%81%E5%B0%B1%E6%98%AF%E5%8C%85%E9%A5%BA%E5%AD%90&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 10,
+     "url": "https://m.baidu.com/s?word=%E5%A6%88%E5%A6%88%E4%BB%A5%E5%90%8E%E4%B8%A4%E7%9C%BC%E4%B8%80%E7%9D%81%E5%B0%B1%E6%98%AF%E5%8C%85%E9%A5%BA%E5%AD%90&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-05T01:59:30.392Z",
+   "lastSeen": "2026-12-05T01:59:30.392Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 4,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9rle1k-1u",
+   "title": "183舰正式亮相中国航展",
+   "url": "https://m.baidu.com/s?word=183%E8%88%B0%E6%AD%A3%E5%BC%8F%E4%BA%AE%E7%9B%B8%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 11,
+     "url": "https://m.baidu.com/s?word=183%E8%88%B0%E6%AD%A3%E5%BC%8F%E4%BA%AE%E7%9B%B8%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-05T01:59:30.392Z",
+   "lastSeen": "2026-12-05T01:59:30.392Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 3,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-7",
+   "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+   "url": "https://an.dywa.ng/ecc.html",
+   "sources": [
+    {
+     "id": "hackernews",
+     "rank": 1,
+     "url": "https://an.dywa.ng/ecc.html",
+     "heat": "899 points"
+    }
+   ],
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 3,
+   "heat": 15,
+   "previousHeat": 14,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-a",
+   "title": "An OS with no threads: The Actor Model",
+   "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+   "sources": [
+    {
+     "id": "hackernews",
+     "rank": 8,
+     "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+     "heat": "335 points"
+    }
+   ],
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 3,
+   "heat": 8,
+   "previousHeat": 6,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-c",
+   "title": "mattpocock / skills",
+   "url": "https://github.com/mattpocock/skills",
+   "blurb": "Skills for Real Engineers. Straight from my .agents directory.",
+   "tag": "Shell",
+   "sources": [
+    {
+     "id": "github",
+     "rank": 1,
+     "url": "https://github.com/mattpocock/skills",
+     "heat": "694 stars today"
+    }
+   ],
+   "image": "https://opengraph.githubassets.com/c7ef416b0d575025b2d533988be61621f0a57236d9a33cb5663303632ff23f82/mattpocock/skills",
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 3,
+   "heat": 15,
+   "previousHeat": 14,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-d",
+   "title": "bitcoin / bitcoin",
+   "url": "https://github.com/bitcoin/bitcoin",
+   "blurb": "Bitcoin Core integration/staging tree",
+   "tag": "C++",
+   "sources": [
+    {
+     "id": "github",
+     "rank": 2,
+     "url": "https://github.com/bitcoin/bitcoin",
+     "heat": "49 stars today"
+    }
+   ],
+   "image": "https://opengraph.githubassets.com/8cce5c35811471c9b24bd79479e5b5d8c6016b4fdcab7ae19e5e8252011896f7/bitcoin/bitcoin",
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 3,
+   "heat": 14,
+   "previousHeat": 13,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-e",
+   "title": "thesysdev / openui",
+   "url": "https://github.com/thesysdev/openui",
+   "blurb": "The Open Standard for Generative UI",
+   "tag": "TypeScript",
+   "sources": [
+    {
+     "id": "github",
+     "rank": 3,
+     "url": "https://github.com/thesysdev/openui",
+     "heat": "231 stars today"
+    }
+   ],
+   "image": "https://repository-images.githubusercontent.com/897268988/21cdb909-ce01-468d-85bd-bfc455e47ebc",
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 3,
+   "heat": 13,
+   "previousHeat": 12,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-f",
+   "title": "andrewyng / openworker",
+   "url": "https://github.com/andrewyng/openworker",
+   "tag": "Python",
+   "sources": [
+    {
+     "id": "github",
+     "rank": 4,
+     "url": "https://github.com/andrewyng/openworker",
+     "heat": "297 stars today"
+    }
+   ],
+   "image": "https://opengraph.githubassets.com/1a66dc92080a44c32ae9512daeb8fe5365518b9d1f4a76b5399e66eff7a6281c/andrewyng/openworker",
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 3,
+   "heat": 12,
+   "previousHeat": 11,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-g",
+   "title": "Universidade-Livre / ciencia-da-computacao",
+   "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+   "blurb": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+   "sources": [
+    {
+     "id": "github",
+     "rank": 5,
+     "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+     "heat": "59 stars today"
+    }
+   ],
+   "image": "https://opengraph.githubassets.com/f2f9af51f33af83cfbbf5b30a31bab5f2df63de2fcc947954bba281413bc6b25/Universidade-Livre/ciencia-da-computacao",
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 3,
+   "heat": 11,
+   "previousHeat": 10,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-h",
+   "title": "ravindu644 / Droidspaces-OSS",
+   "url": "https://github.com/ravindu644/Droidspaces-OSS",
+   "blurb": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+   "tag": "Kotlin",
+   "sources": [
+    {
+     "id": "github",
+     "rank": 6,
+     "url": "https://github.com/ravindu644/Droidspaces-OSS",
+     "heat": "135 stars today"
+    }
+   ],
+   "image": "https://opengraph.githubassets.com/4ab7d8b266ac261fa254d146deeac90121e72319e456d9cfb569b80580697b8c/ravindu644/Droidspaces-OSS",
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 3,
+   "heat": 10,
+   "previousHeat": 9,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-i",
+   "title": "Infisical / infisical",
+   "url": "https://github.com/Infisical/infisical",
+   "blurb": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+   "tag": "TypeScript",
+   "sources": [
+    {
+     "id": "github",
+     "rank": 8,
+     "url": "https://github.com/Infisical/infisical",
+     "heat": "66 stars today"
+    }
+   ],
+   "image": "https://repository-images.githubusercontent.com/521655652/f4dfe248-8d79-4dc0-a1c7-a368961856f5",
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 3,
+   "heat": 8,
+   "previousHeat": 7,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-k",
+   "title": "ChromeDevTools / chrome-devtools-mcp",
+   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+   "blurb": "Chrome DevTools for coding agents",
+   "tag": "TypeScript",
+   "sources": [
+    {
+     "id": "github",
+     "rank": 10,
+     "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+     "heat": "158 stars today"
+    }
+   ],
+   "image": "https://opengraph.githubassets.com/5aa86fda87b97ddedb5433793db9c201c49948dd6728d39ba56a3a2a22676fbf/ChromeDevTools/chrome-devtools-mcp",
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 3,
+   "heat": 6,
+   "previousHeat": 5,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-l",
+   "title": "TauricResearch / TradingAgents",
+   "url": "https://github.com/TauricResearch/TradingAgents",
+   "blurb": "TradingAgents: Towards Agentic Finance Research",
+   "tag": "TypeScript",
+   "sources": [
+    {
+     "id": "github",
+     "rank": 11,
+     "url": "https://github.com/TauricResearch/TradingAgents",
+     "heat": "215 stars today"
+    }
+   ],
+   "image": "https://repository-images.githubusercontent.com/909213664/8cfc671d-b54b-400e-beab-8ef0bbf39aa1",
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 3,
+   "heat": 5,
+   "previousHeat": 4,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-r",
+   "title": "别再用 AI 写计算逻辑了：你的页面卡死，连鼠标都点不动",
+   "url": "https://juejin.cn/post/7714720425897246756",
+   "sources": [
+    {
+     "id": "juejin",
+     "rank": 2,
+     "url": "https://juejin.cn/post/7714720425897246756",
+     "heat": "562 阅读"
+    }
+   ],
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 3,
+   "heat": 14,
+   "previousHeat": 11,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-s",
+   "title": "Laravel Go 高性能全栈框架发布",
+   "url": "https://juejin.cn/post/7714567094885253135",
+   "sources": [
+    {
+     "id": "juejin",
+     "rank": 4,
+     "url": "https://juejin.cn/post/7714567094885253135",
+     "heat": "469 阅读"
+    }
+   ],
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 3,
+   "heat": 12,
+   "previousHeat": 10,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-u",
+   "title": "Claude Code 团队是如何做代码审查的",
+   "url": "https://juejin.cn/post/7714593032323645466",
+   "sources": [
+    {
+     "id": "juejin",
+     "rank": 6,
+     "url": "https://juejin.cn/post/7714593032323645466",
+     "heat": "411 阅读"
+    }
+   ],
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 3,
+   "heat": 10,
+   "previousHeat": 8,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-t",
+   "title": "2027 制药行业 ERP 系统架构选型笔记：从 GMP 合规追溯到动态 MCP 接入",
+   "url": "https://juejin.cn/post/7715034013349642280",
+   "sources": [
+    {
+     "id": "juejin",
+     "rank": 7,
+     "url": "https://juejin.cn/post/7715034013349642280",
+     "heat": "415 阅读"
+    }
+   ],
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 3,
+   "heat": 9,
+   "previousHeat": 9,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-x",
+   "title": "当 Harness 标准化后，工程师还剩什么？",
+   "url": "https://juejin.cn/post/7715045210581221416",
+   "sources": [
+    {
+     "id": "juejin",
+     "rank": 8,
+     "url": "https://juejin.cn/post/7715045210581221416",
+     "heat": "349 阅读"
+    }
+   ],
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 3,
+   "heat": 8,
+   "previousHeat": 5,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-w",
+   "title": "基于踩过的坑，浅聊一下vh、svh、lvh、dvh",
+   "url": "https://juejin.cn/post/7714536746366566440",
+   "sources": [
+    {
+     "id": "juejin",
+     "rank": 9,
+     "url": "https://juejin.cn/post/7714536746366566440",
+     "heat": "388 阅读"
+    }
+   ],
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 3,
+   "heat": 7,
+   "previousHeat": 6,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-8",
+   "title": "Avoiding embarrassment is getting expensive",
+   "url": "https://tornikeo.com/avoiding-embarrassment/",
+   "sources": [
+    {
+     "id": "hackernews",
+     "rank": 3,
+     "url": "https://tornikeo.com/avoiding-embarrassment/",
+     "heat": "449 points"
+    }
+   ],
+   "image": "https://tornikeo.com/assets/img/og/avoiding-embarrassment.png",
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-05T01:59:30.392Z",
+   "polls": 2,
+   "heat": 0,
+   "previousHeat": 12,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-9",
+   "title": "How I almost found the eMudhra d=4 Private Key",
+   "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+   "sources": [
+    {
+     "id": "hackernews",
+     "rank": 6,
+     "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+     "heat": "347 points"
+    }
+   ],
+   "image": "http://vg07.met.vgwort.de/na/9572af0d5825421e8347534845ee716d",
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-05T01:59:30.392Z",
+   "polls": 2,
+   "heat": 0,
+   "previousHeat": 9,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-b",
+   "title": "Got PQC?",
+   "url": "https://www.gotpqc.com",
+   "sources": [
+    {
+     "id": "hackernews",
+     "rank": 8,
+     "url": "https://www.gotpqc.com",
+     "heat": "302 points"
+    }
+   ],
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-05T01:59:30.392Z",
+   "polls": 2,
+   "heat": 0,
+   "previousHeat": 7,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-p",
+   "title": "我用 Next.js 16 给电竞馆做了套排班工资系统：从 localStorage 到 MySQL，踩了 7 个坑",
+   "url": "https://juejin.cn/post/7714351960786812979",
+   "sources": [
+    {
+     "id": "juejin",
+     "rank": 2,
+     "url": "https://juejin.cn/post/7714351960786812979",
+     "heat": "434 阅读"
+    }
+   ],
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-05T01:59:30.392Z",
+   "polls": 2,
+   "heat": 0,
+   "previousHeat": 13,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-v",
+   "title": "Flutter组件封装：聊天气包图片组件NChatBubble",
+   "url": "https://juejin.cn/post/7714541774018854938",
+   "sources": [
+    {
+     "id": "juejin",
+     "rank": 8,
+     "url": "https://juejin.cn/post/7714541774018854938",
+     "heat": "319 阅读"
+    }
+   ],
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-05T01:59:30.392Z",
+   "polls": 2,
+   "heat": 0,
+   "previousHeat": 7,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-1d",
+   "title": "抖音商城年终狂欢季好券超省心",
+   "url": "https://s.weibo.com/weibo?q=%23%E6%8A%96%E9%9F%B3%E5%95%86%E5%9F%8E%E5%B9%B4%E7%BB%88%E7%8B%82%E6%AC%A2%E5%AD%A3%E5%A5%BD%E5%88%B8%E8%B6%85%E7%9C%81%E5%BF%83%23",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 4,
+     "url": "https://s.weibo.com/weibo?q=%23%E6%8A%96%E9%9F%B3%E5%95%86%E5%9F%8E%E5%B9%B4%E7%BB%88%E7%8B%82%E6%AC%A2%E5%AD%A3%E5%A5%BD%E5%88%B8%E8%B6%85%E7%9C%81%E5%BF%83%23",
+     "heat": "90.4万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-05T01:59:30.392Z",
+   "polls": 2,
+   "heat": 0,
+   "previousHeat": 11,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-1e",
+   "title": "唐嫣新剧一个月房贷还八万",
+   "url": "https://s.weibo.com/weibo?q=%23%E5%94%90%E5%AB%A3%E6%96%B0%E5%89%A7%E4%B8%80%E4%B8%AA%E6%9C%88%E6%88%BF%E8%B4%B7%E8%BF%98%E5%85%AB%E4%B8%87%23",
+   "tag": "热",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 5,
+     "url": "https://s.weibo.com/weibo?q=%23%E5%94%90%E5%AB%A3%E6%96%B0%E5%89%A7%E4%B8%80%E4%B8%AA%E6%9C%88%E6%88%BF%E8%B4%B7%E8%BF%98%E5%85%AB%E4%B8%87%23",
+     "heat": "68.9万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-05T01:59:30.392Z",
+   "polls": 2,
+   "heat": 0,
+   "previousHeat": 10,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-1b",
+   "title": "小林制药毒保健品已致数百人死亡",
+   "url": "https://m.baidu.com/s?word=%E5%B0%8F%E6%9E%97%E5%88%B6%E8%8D%AF%E6%AF%92%E4%BF%9D%E5%81%A5%E5%93%81%E5%B7%B2%E8%87%B4%E6%95%B0%E7%99%BE%E4%BA%BA%E6%AD%BB%E4%BA%A1&sa=fyb_news",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 9,
+     "url": "https://s.weibo.com/weibo?q=%23%E5%B0%8F%E6%9E%97%E5%88%B6%E8%8D%AF%E6%AF%92%E4%BF%9D%E5%81%A5%E5%93%81%E5%B7%B2%E8%87%B4%E6%95%B0%E7%99%BE%E4%BA%BA%E6%AD%BB%E4%BA%A1%23",
+     "heat": "25.8万"
+    },
+    {
+     "id": "baidu",
+     "rank": 7,
+     "url": "https://m.baidu.com/s?word=%E5%B0%8F%E6%9E%97%E5%88%B6%E8%8D%AF%E6%AF%92%E4%BF%9D%E5%81%A5%E5%93%81%E5%B7%B2%E8%87%B4%E6%95%B0%E7%99%BE%E4%BA%BA%E6%AD%BB%E4%BA%A1&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-05T01:59:30.392Z",
+   "polls": 2,
+   "heat": 0,
+   "previousHeat": 22,
+   "peakSources": 2
+  },
+  {
+   "id": "mx9ddf0r-1m",
+   "title": "山不再高 路不再长",
+   "url": "https://m.baidu.com/s?word=%E5%B1%B1%E4%B8%8D%E5%86%8D%E9%AB%98+%E8%B7%AF%E4%B8%8D%E5%86%8D%E9%95%BF&sa=fyb_news",
+   "tag": "置顶",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 1,
+     "url": "https://m.baidu.com/s?word=%E5%B1%B1%E4%B8%8D%E5%86%8D%E9%AB%98+%E8%B7%AF%E4%B8%8D%E5%86%8D%E9%95%BF&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-05T01:59:30.392Z",
+   "polls": 2,
+   "heat": 0,
+   "previousHeat": 14,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-1p",
+   "title": "从“世界工厂”到“方案提供者”",
+   "url": "https://m.baidu.com/s?word=%E4%BB%8E%E2%80%9C%E4%B8%96%E7%95%8C%E5%B7%A5%E5%8E%82%E2%80%9D%E5%88%B0%E2%80%9C%E6%96%B9%E6%A1%88%E6%8F%90%E4%BE%9B%E8%80%85%E2%80%9D&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 4,
+     "url": "https://m.baidu.com/s?word=%E4%BB%8E%E2%80%9C%E4%B8%96%E7%95%8C%E5%B7%A5%E5%8E%82%E2%80%9D%E5%88%B0%E2%80%9C%E6%96%B9%E6%A1%88%E6%8F%90%E4%BE%9B%E8%80%85%E2%80%9D&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-05T01:59:30.392Z",
+   "polls": 2,
+   "heat": 0,
+   "previousHeat": 11,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-1x",
+   "title": "金融监管部门要求提前退保系谣言",
+   "url": "https://m.baidu.com/s?word=%E9%87%91%E8%9E%8D%E7%9B%91%E7%AE%A1%E9%83%A8%E9%97%A8%E8%A6%81%E6%B1%82%E6%8F%90%E5%89%8D%E9%80%80%E4%BF%9D%E7%B3%BB%E8%B0%A3%E8%A8%80&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 12,
+     "url": "https://m.baidu.com/s?word=%E9%87%91%E8%9E%8D%E7%9B%91%E7%AE%A1%E9%83%A8%E9%97%A8%E8%A6%81%E6%B1%82%E6%8F%90%E5%89%8D%E9%80%80%E4%BF%9D%E7%B3%BB%E8%B0%A3%E8%A8%80&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-05T01:59:30.392Z",
+   "polls": 2,
+   "heat": 0,
+   "previousHeat": 3,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-3",
+   "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+   "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+   "sources": [
+    {
+     "id": "hackernews",
+     "rank": 4,
+     "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+     "heat": "482 points"
+    }
+   ],
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-04T19:21:23.787Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-5",
+   "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+   "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+   "sources": [
+    {
+     "id": "hackernews",
+     "rank": 6,
+     "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+     "heat": "461 points"
+    }
+   ],
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-04T19:21:23.787Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-6",
+   "title": "Richest 0.01% of Americans now hold their largest share of wealth in US history",
+   "url": "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j",
+   "sources": [
+    {
+     "id": "hackernews",
+     "rank": 7,
+     "url": "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j",
+     "heat": "455 points"
+    }
+   ],
+   "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:2siuzncztvvgr47k7e7esvim/bafkreifqcyimfysr6wuctobxgy7onyeoii5adsyhy2f556yeoogsnb6u7y",
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-04T19:21:23.787Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-y",
+   "title": "黄仁勋证实其婚外情“女主”黄乐曾向英伟达求职，但最终未获录用",
+   "url": "https://www.ithome.com/1/037/316.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 1,
+     "url": "https://www.ithome.com/1/037/316.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/18bc4473-edfb-4d2c-83b8-e5317907d778.jpg",
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-04T19:21:23.787Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-z",
+   "title": "拉瑞安新作《神界》设计细节公开：玩家行动将改变整个世界，衬托得《博德之门 3》像线性游戏",
+   "url": "https://www.ithome.com/1/037/315.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 2,
+     "url": "https://www.ithome.com/1/037/315.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/aafdca23-0073-403c-9e5e-4c6c0b75d1c0.jpg",
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-04T19:21:23.787Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-10",
+   "title": "国内航线燃油附加费今日起调整：800 公里以上涨 10 元，800 公里及以下不变",
+   "url": "https://www.ithome.com/1/037/314.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 3,
+     "url": "https://www.ithome.com/1/037/314.htm"
+    }
+   ],
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-04T19:21:23.787Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-11",
+   "title": "美股科技股现抛售潮，英伟达、AMD、博通、英特尔等芯片股集体跌超 8%",
+   "url": "https://www.ithome.com/1/037/313.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 4,
+     "url": "https://www.ithome.com/1/037/313.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/3b2629aa-ab98-4c39-8370-1f777f194ca8.jpg",
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-04T19:21:23.787Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-12",
+   "title": "英伟达美股跌超 9%，公司预计将推迟提交季度财报 10-Q 文件",
+   "url": "https://www.ithome.com/1/037/312.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 5,
+     "url": "https://www.ithome.com/1/037/312.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/6636b5f8-f7c0-4bcd-a7b7-42b7121459d4.jpg",
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-04T19:21:23.787Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-13",
+   "title": "AI 陪伴机器人走向实体化：中国工厂竞逐“情感陪伴”新市场",
+   "url": "https://www.ithome.com/1/037/311.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 6,
+     "url": "https://www.ithome.com/1/037/311.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/ee4e5f22-9db2-4b52-b378-b0f08a836620.png",
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-04T19:21:23.787Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-14",
+   "title": "2027 款东风本田英仕派内饰官图公布，12 月 6 日正式上市",
+   "url": "https://www.ithome.com/1/037/310.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 7,
+     "url": "https://www.ithome.com/1/037/310.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/8b8b6529-6440-4842-be33-639ff6f24018.png",
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-04T19:21:23.787Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-15",
+   "title": "税务部门明确：个人折价出售闲置物品无需缴纳个税",
+   "url": "https://www.ithome.com/1/037/302.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 8,
+     "url": "https://www.ithome.com/1/037/302.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/5cc089c2-c3e4-48ef-849e-25ce10dc83d8.jpg?x-bce-process=image/format,f_auto",
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-04T19:21:23.787Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-16",
+   "title": "1996 年经典游戏《异形三部曲》重制版公布：2027 年登陆全平台，保留原版全部 30 个关卡",
+   "url": "https://www.ithome.com/1/037/301.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 9,
+     "url": "https://www.ithome.com/1/037/301.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/c505d9b5-c002-4803-96b5-5514f811b956.jpg",
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-04T19:21:23.787Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-17",
+   "title": "一加 Turbo 7 Pro 跑分曝光：搭载骁龙 8 Gen5 处理器，本月发布",
+   "url": "https://www.ithome.com/1/037/292.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 10,
+     "url": "https://www.ithome.com/1/037/292.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/ae54e302-c274-4126-8991-7230019b5be5.jpg",
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-04T19:21:23.787Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-18",
+   "title": "印度钢铁巨头 JSW 下场造车，结果首款车型 Combat 从平台到零件全来自中国",
+   "url": "https://www.ithome.com/1/037/291.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 11,
+     "url": "https://www.ithome.com/1/037/291.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/29e670e2-5364-42a1-8c97-9fa71a920b65.png",
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-04T19:21:23.787Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-19",
+   "title": "农夫山泉：钟睒睒捐赠 100 亿元股份，建设钱塘大学",
+   "url": "https://www.ithome.com/1/037/290.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 12,
+     "url": "https://www.ithome.com/1/037/290.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/fe2dbcec-9593-412b-a7c9-3e97927ff160.jpg?x-bce-process=image/format,f_auto",
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-04T19:21:23.787Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-1a",
+   "title": "网友找芒果tv退会员费",
+   "url": "https://s.weibo.com/weibo?q=%23%E7%BD%91%E5%8F%8B%E6%89%BE%E8%8A%92%E6%9E%9Ctv%E9%80%80%E4%BC%9A%E5%91%98%E8%B4%B9%23",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 1,
+     "url": "https://s.weibo.com/weibo?q=%23%E7%BD%91%E5%8F%8B%E6%89%BE%E8%8A%92%E6%9E%9Ctv%E9%80%80%E4%BC%9A%E5%91%98%E8%B4%B9%23",
+     "heat": "12.7万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-04T19:21:23.787Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-1c",
+   "title": "智慧物流助力快递业驶上发展快车道",
+   "url": "https://s.weibo.com/weibo?q=%23%E6%99%BA%E6%85%A7%E7%89%A9%E6%B5%81%E5%8A%A9%E5%8A%9B%E5%BF%AB%E9%80%92%E4%B8%9A%E9%A9%B6%E4%B8%8A%E5%8F%91%E5%B1%95%E5%BF%AB%E8%BD%A6%E9%81%93%23",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 3,
+     "url": "https://s.weibo.com/weibo?q=%23%E6%99%BA%E6%85%A7%E7%89%A9%E6%B5%81%E5%8A%A9%E5%8A%9B%E5%BF%AB%E9%80%92%E4%B8%9A%E9%A9%B6%E4%B8%8A%E5%8F%91%E5%B1%95%E5%BF%AB%E8%BD%A6%E9%81%93%23",
+     "heat": "9.1万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-04T19:21:23.787Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-1f",
+   "title": "肖战喜欢孙燕姿整整21年",
+   "url": "https://s.weibo.com/weibo?q=%23%E8%82%96%E6%88%98%E5%96%9C%E6%AC%A2%E5%AD%99%E7%87%95%E5%A7%BF%E6%95%B4%E6%95%B421%E5%B9%B4%23",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 6,
+     "url": "https://s.weibo.com/weibo?q=%23%E8%82%96%E6%88%98%E5%96%9C%E6%AC%A2%E5%AD%99%E7%87%95%E5%A7%BF%E6%95%B4%E6%95%B421%E5%B9%B4%23",
+     "heat": "7.7万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-04T19:21:23.787Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-1g",
+   "title": "张佳宁高龄产妇",
+   "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E4%BD%B3%E5%AE%81%E9%AB%98%E9%BE%84%E4%BA%A7%E5%A6%87%23",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 7,
+     "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E4%BD%B3%E5%AE%81%E9%AB%98%E9%BE%84%E4%BA%A7%E5%A6%87%23",
+     "heat": "7.7万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-04T19:21:23.787Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-1h",
+   "title": "特斯拉FSD付费租赁体验",
+   "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%96%AF%E6%8B%89FSD%E4%BB%98%E8%B4%B9%E7%A7%9F%E8%B5%81%E4%BD%93%E9%AA%8C",
+   "tag": "新",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 8,
+     "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%96%AF%E6%8B%89FSD%E4%BB%98%E8%B4%B9%E7%A7%9F%E8%B5%81%E4%BD%93%E9%AA%8C",
+     "heat": "7.7万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-04T19:21:23.787Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-1i",
+   "title": "特斯拉6.4万FSD开推",
+   "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%96%AF%E6%8B%896.4%E4%B8%87FSD%E5%BC%80%E6%8E%A8",
+   "tag": "新",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 9,
+     "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%96%AF%E6%8B%896.4%E4%B8%87FSD%E5%BC%80%E6%8E%A8",
+     "heat": "7.7万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-04T19:21:23.787Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-1j",
+   "title": "发明这样吃苹果的简直天才",
+   "url": "https://s.weibo.com/weibo?q=%E5%8F%91%E6%98%8E%E8%BF%99%E6%A0%B7%E5%90%83%E8%8B%B9%E6%9E%9C%E7%9A%84%E7%AE%80%E7%9B%B4%E5%A4%A9%E6%89%8D",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 10,
+     "url": "https://s.weibo.com/weibo?q=%E5%8F%91%E6%98%8E%E8%BF%99%E6%A0%B7%E5%90%83%E8%8B%B9%E6%9E%9C%E7%9A%84%E7%AE%80%E7%9B%B4%E5%A4%A9%E6%89%8D",
+     "heat": "7.7万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-04T19:21:23.787Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-1k",
+   "title": "加油加满和加200元有什么区别",
+   "url": "https://s.weibo.com/weibo?q=%23%E5%8A%A0%E6%B2%B9%E5%8A%A0%E6%BB%A1%E5%92%8C%E5%8A%A0200%E5%85%83%E6%9C%89%E4%BB%80%E4%B9%88%E5%8C%BA%E5%88%AB%23",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 11,
+     "url": "https://s.weibo.com/weibo?q=%23%E5%8A%A0%E6%B2%B9%E5%8A%A0%E6%BB%A1%E5%92%8C%E5%8A%A0200%E5%85%83%E6%9C%89%E4%BB%80%E4%B9%88%E5%8C%BA%E5%88%AB%23",
+     "heat": "7.6万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-04T19:21:23.787Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-1n",
+   "title": "中小学幼儿园全面设置公安机关护学岗",
+   "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%B0%8F%E5%AD%A6%E5%B9%BC%E5%84%BF%E5%9B%AD%E5%85%A8%E9%9D%A2%E8%AE%BE%E7%BD%AE%E5%85%AC%E5%AE%89%E6%9C%BA%E5%85%B3%E6%8A%A4%E5%AD%A6%E5%B2%97&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 2,
+     "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%B0%8F%E5%AD%A6%E5%B9%BC%E5%84%BF%E5%9B%AD%E5%85%A8%E9%9D%A2%E8%AE%BE%E7%BD%AE%E5%85%AC%E5%AE%89%E6%9C%BA%E5%85%B3%E6%8A%A4%E5%AD%A6%E5%B2%97&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-04T19:21:23.787Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-1o",
+   "title": "蔡天凤丈夫和继父听到裁决失声痛哭",
+   "url": "https://m.baidu.com/s?word=%E8%94%A1%E5%A4%A9%E5%87%A4%E4%B8%88%E5%A4%AB%E5%92%8C%E7%BB%A7%E7%88%B6%E5%90%AC%E5%88%B0%E8%A3%81%E5%86%B3%E5%A4%B1%E5%A3%B0%E7%97%9B%E5%93%AD&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 3,
+     "url": "https://m.baidu.com/s?word=%E8%94%A1%E5%A4%A9%E5%87%A4%E4%B8%88%E5%A4%AB%E5%92%8C%E7%BB%A7%E7%88%B6%E5%90%AC%E5%88%B0%E8%A3%81%E5%86%B3%E5%A4%B1%E5%A3%B0%E7%97%9B%E5%93%AD&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-04T19:21:23.787Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-1q",
+   "title": "老外吃中餐吃成了“老内”",
+   "url": "https://m.baidu.com/s?word=%E8%80%81%E5%A4%96%E5%90%83%E4%B8%AD%E9%A4%90%E5%90%83%E6%88%90%E4%BA%86%E2%80%9C%E8%80%81%E5%86%85%E2%80%9D&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 5,
+     "url": "https://m.baidu.com/s?word=%E8%80%81%E5%A4%96%E5%90%83%E4%B8%AD%E9%A4%90%E5%90%83%E6%88%90%E4%BA%86%E2%80%9C%E8%80%81%E5%86%85%E2%80%9D&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-04T19:21:23.787Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-1r",
+   "title": "明星火锅店贤合庄成失信被执行人",
+   "url": "https://m.baidu.com/s?word=%E6%98%8E%E6%98%9F%E7%81%AB%E9%94%85%E5%BA%97%E8%B4%A4%E5%90%88%E5%BA%84%E6%88%90%E5%A4%B1%E4%BF%A1%E8%A2%AB%E6%89%A7%E8%A1%8C%E4%BA%BA&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 6,
+     "url": "https://m.baidu.com/s?word=%E6%98%8E%E6%98%9F%E7%81%AB%E9%94%85%E5%BA%97%E8%B4%A4%E5%90%88%E5%BA%84%E6%88%90%E5%A4%B1%E4%BF%A1%E8%A2%AB%E6%89%A7%E8%A1%8C%E4%BA%BA&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-04T19:21:23.787Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-1s",
+   "title": "双枪机器人出枪",
+   "url": "https://m.baidu.com/s?word=%E5%8F%8C%E6%9E%AA%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%87%BA%E6%9E%AA&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 7,
+     "url": "https://m.baidu.com/s?word=%E5%8F%8C%E6%9E%AA%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%87%BA%E6%9E%AA&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-04T19:21:23.787Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-1u",
+   "title": "一到睡前就忍不住想吃东西怎么办",
+   "url": "https://m.baidu.com/s?word=%E4%B8%80%E5%88%B0%E7%9D%A1%E5%89%8D%E5%B0%B1%E5%BF%8D%E4%B8%8D%E4%BD%8F%E6%83%B3%E5%90%83%E4%B8%9C%E8%A5%BF%E6%80%8E%E4%B9%88%E5%8A%9E&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 9,
+     "url": "https://m.baidu.com/s?word=%E4%B8%80%E5%88%B0%E7%9D%A1%E5%89%8D%E5%B0%B1%E5%BF%8D%E4%B8%8D%E4%BD%8F%E6%83%B3%E5%90%83%E4%B8%9C%E8%A5%BF%E6%80%8E%E4%B9%88%E5%8A%9E&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-04T19:21:23.787Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-1v",
+   "title": "中国游客接连失联 泰警方发保护措施",
+   "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%9B%BD%E6%B8%B8%E5%AE%A2%E6%8E%A5%E8%BF%9E%E5%A4%B1%E8%81%94+%E6%B3%B0%E8%AD%A6%E6%96%B9%E5%8F%91%E4%BF%9D%E6%8A%A4%E6%8E%AA%E6%96%BD&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 10,
+     "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%9B%BD%E6%B8%B8%E5%AE%A2%E6%8E%A5%E8%BF%9E%E5%A4%B1%E8%81%94+%E6%B3%B0%E8%AD%A6%E6%96%B9%E5%8F%91%E4%BF%9D%E6%8A%A4%E6%8E%AA%E6%96%BD&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-04T19:21:23.787Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx9ddf0r-1w",
+   "title": "《没那么简单》版税16年前就入账6060万",
+   "url": "https://m.baidu.com/s?word=%E3%80%8A%E6%B2%A1%E9%82%A3%E4%B9%88%E7%AE%80%E5%8D%95%E3%80%8B%E7%89%88%E7%A8%8E16%E5%B9%B4%E5%89%8D%E5%B0%B1%E5%85%A5%E8%B4%A66060%E4%B8%87&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 11,
+     "url": "https://m.baidu.com/s?word=%E3%80%8A%E6%B2%A1%E9%82%A3%E4%B9%88%E7%AE%80%E5%8D%95%E3%80%8B%E7%89%88%E7%A8%8E16%E5%B9%B4%E5%89%8D%E5%B0%B1%E5%85%A5%E8%B4%A66060%E4%B8%87&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-04T19:21:23.787Z",
+   "lastSeen": "2026-12-04T19:21:23.787Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx8tlihq-z",
+   "title": "一人公司用 FastAPI+Vue3 搭工作台，我把 5 个阶段跑通了",
+   "url": "https://juejin.cn/post/7714718621200908338",
+   "sources": [
+    {
+     "id": "juejin",
+     "rank": 3,
+     "url": "https://juejin.cn/post/7714718621200908338",
+     "heat": "476 阅读"
+    }
+   ],
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T10:07:49.214Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 4,
+   "heat": 14,
+   "previousHeat": 13,
+   "peakSources": 1
+  },
+  {
+   "id": "mx8tlihq-b",
+   "title": "Keeping HTTPS Connections Safe in Chrome",
+   "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+   "sources": [
+    {
+     "id": "hackernews",
+     "rank": 5,
+     "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+     "heat": "467 points"
+    }
+   ],
+   "image": "https://blog.google/static/blogv2/images/google-1000x1000.png?version=pr20261202-2024",
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T10:07:49.214Z",
+   "lastSeen": "2026-12-04T19:21:23.787Z",
+   "polls": 2,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx8tlihq-1p",
+   "title": "未来10年 孩子要往这些方向培养",
+   "url": "https://m.baidu.com/s?word=%E6%9C%AA%E6%9D%A510%E5%B9%B4+%E5%AD%A9%E5%AD%90%E8%A6%81%E5%BE%80%E8%BF%99%E4%BA%9B%E6%96%B9%E5%90%91%E5%9F%B9%E5%85%BB&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 8,
+     "url": "https://m.baidu.com/s?word=%E6%9C%AA%E6%9D%A510%E5%B9%B4+%E5%AD%A9%E5%AD%90%E8%A6%81%E5%BE%80%E8%BF%99%E4%BA%9B%E6%96%B9%E5%90%91%E5%9F%B9%E5%85%BB&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-04T10:07:49.214Z",
+   "lastSeen": "2026-12-04T19:21:23.787Z",
+   "polls": 2,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx8tlihq-3",
+   "title": "Qwen4-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "sources": [
+    {
+     "id": "hackernews",
+     "rank": 4,
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+     "heat": "699 points"
+    }
+   ],
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png",
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T10:07:49.214Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx8tlihq-5",
+   "title": "I quit big tech to build with AI",
+   "url": "https://drawsolve.com/blog/building-with-ai",
+   "sources": [
+    {
+     "id": "hackernews",
+     "rank": 6,
+     "url": "https://drawsolve.com/blog/building-with-ai",
+     "heat": "588 points"
+    }
+   ],
+   "image": "https://drawsolve.com/static/platform/blog-building-with-ai-cover.png",
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T10:07:49.214Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx8tlihq-8",
+   "title": "Post-quantum key exchange in Tailscale v1.106",
+   "url": "https://tailscale.com/blog/pqc-key-exchange",
+   "sources": [
+    {
+     "id": "hackernews",
+     "rank": 9,
+     "url": "https://tailscale.com/blog/pqc-key-exchange",
+     "heat": "435 points"
+    }
+   ],
+   "image": "https://tailscale.com/api/og-image?id=4f245bf4-557c-4ebe-8571-b3d8be246abe",
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T10:07:49.214Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx8tlihq-9",
+   "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+   "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+   "sources": [
+    {
+     "id": "hackernews",
+     "rank": 10,
+     "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+     "heat": "333 points"
+    }
+   ],
+   "image": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090/share.jpg?v=3",
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T10:07:49.214Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx8tlihq-a",
+   "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
+   "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+   "sources": [
+    {
+     "id": "hackernews",
+     "rank": 11,
+     "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+     "heat": "306 points"
+    }
+   ],
+   "image": "https://wojciechkulik.pl/images/covers/accessibility-permission.jpeg",
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T10:07:49.214Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx8tlihq-t",
+   "title": "阿里又来一王炸，QBot 能组团干活了",
+   "url": "https://juejin.cn/post/7715033963223334950",
+   "sources": [
+    {
+     "id": "juejin",
+     "rank": 6,
+     "url": "https://juejin.cn/post/7715033963223334950",
+     "heat": "468 阅读"
+    }
+   ],
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T10:07:49.214Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1,
+   "image": "https://cdn.jsdelivr.net/gh/doggaifan/picbed/e927715ef12bb0303a45be3212165f8c.png"
+  },
+  {
+   "id": "mx8tlihq-u",
+   "title": "前端日志和后端日志怎么记：分级、JSON 格式、按天分文件与保留策略",
+   "url": "https://juejin.cn/post/7714180504904335387",
+   "sources": [
+    {
+     "id": "juejin",
+     "rank": 7,
+     "url": "https://juejin.cn/post/7714180504904335387",
+     "heat": "447 阅读"
+    }
+   ],
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T10:07:49.214Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx8tlihq-v",
+   "title": "JetBrains 启动自愿离职计划：AI 冲击下，Kotlin 的未来在哪里",
+   "url": "https://juejin.cn/post/7714924176699818019",
+   "sources": [
+    {
+     "id": "juejin",
+     "rank": 8,
+     "url": "https://juejin.cn/post/7714924176699818019",
+     "heat": "455 阅读"
+    }
+   ],
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T10:07:49.214Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx8tlihq-x",
+   "title": "2027 年初，uni-app 官方停更，老项目该何去何从？",
+   "url": "https://juejin.cn/post/7714979094500737059",
+   "sources": [
+    {
+     "id": "juejin",
+     "rank": 10,
+     "url": "https://juejin.cn/post/7714979094500737059",
+     "heat": "421 阅读"
+    }
+   ],
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T10:07:49.214Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx8tlihq-y",
+   "title": "GitHub 热榜上手｜Astryx：一周 +1.3 万 star 的 Agent 设计系统",
+   "url": "https://juejin.cn/post/7714365311848841235",
+   "sources": [
+    {
+     "id": "juejin",
+     "rank": 11,
+     "url": "https://juejin.cn/post/7714365311848841235",
+     "heat": "442 阅读"
+    }
+   ],
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T10:07:49.214Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx8tlihq-10",
+   "title": "我国牵头制定，核电安全仪控领域又一国际标准正式发布",
+   "url": "https://www.ithome.com/1/037/127.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 1,
+     "url": "https://www.ithome.com/1/037/127.htm"
+    }
+   ],
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T10:07:49.214Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx8tlihq-11",
+   "title": "华为全新手表系列首销新纪录：消息称 WATCH Air 首销半日破 3 万台",
+   "url": "https://www.ithome.com/1/037/126.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 2,
+     "url": "https://www.ithome.com/1/037/126.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/6f38debe-a666-4b52-b3f0-77c24f2b5ab4.jpg?x-bce-process=image/format,f_auto",
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T10:07:49.214Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx8tlihq-12",
+   "title": "国产第三代电磁枪首次亮相中国航展：口径加大，能自动测距",
+   "url": "https://www.ithome.com/1/037/125.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 3,
+     "url": "https://www.ithome.com/1/037/125.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/b8620371-5303-4aa0-8e8b-e1b48b55ed5a.png",
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T10:07:49.214Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx8tlihq-13",
+   "title": "英特尔认证三星、SK 海力士、美光三家 HBM 供应商，启动先进封装生产",
+   "url": "https://www.ithome.com/1/037/124.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 4,
+     "url": "https://www.ithome.com/1/037/124.htm"
+    }
+   ],
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T10:07:49.214Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx8tlihq-14",
+   "title": "五菱缤果 Pro 累计销量突破 10 万台，缤果家族连续 4 个月销量破 2 万",
+   "url": "https://www.ithome.com/1/037/123.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 5,
+     "url": "https://www.ithome.com/1/037/123.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/eebda47c-06ab-41a2-915e-d67206b7e420.png",
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T10:07:49.214Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx8tlihq-15",
+   "title": "聚焦 AI 与机器人等领域：我国新增 16 个国家先进制造业集群，上海、深广韶 AI 集群在列",
+   "url": "https://www.ithome.com/1/037/122.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 6,
+     "url": "https://www.ithome.com/1/037/122.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/7655cc32-3063-4d08-9665-288876bd9b7f.png",
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T10:07:49.214Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx8tlihq-16",
+   "title": "小米 18 现身 Geekbench：高通第六代骁龙 8 至尊版 + 16GB 内存，本月发布",
+   "url": "https://www.ithome.com/1/037/121.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 7,
+     "url": "https://www.ithome.com/1/037/121.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/61e41bab-df33-4567-9b70-593ad1d8bd10.jpg",
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T10:07:49.214Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx8tlihq-17",
+   "title": "魅族 Flyme AI 助手新增工作模式，接入千问办公、腾讯 WorkBuddy 及百度搭子",
+   "url": "https://www.ithome.com/1/037/120.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 8,
+     "url": "https://www.ithome.com/1/037/120.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/535deb3b-17fa-4cd5-b9db-c5846573567b.png",
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T10:07:49.214Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx8tlihq-18",
+   "title": "长电科技：3 倍光罩尺寸 XDFOI-T、5.5 倍光罩尺寸 XDFOI-B 均已小批量生产",
+   "url": "https://www.ithome.com/1/037/119.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 9,
+     "url": "https://www.ithome.com/1/037/119.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/698984ac-50a2-475f-b45f-5f7012f45d2c.png",
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T10:07:49.214Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx8tlihq-19",
+   "title": "吉利银河 M8 将于 12 月 9 日上市，预售价 19.98 万元起",
+   "url": "https://www.ithome.com/1/037/117.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 10,
+     "url": "https://www.ithome.com/1/037/117.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/fcdb97f6-b57e-4faa-a832-68c8a5980df0.jpg?x-bce-process=image/format,f_auto",
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T10:07:49.214Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx8tlihq-1a",
+   "title": "MINI COOPER 开场白限定配色上市，限时礼遇价 20.98 万元起",
+   "url": "https://www.ithome.com/1/037/116.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 11,
+     "url": "https://www.ithome.com/1/037/116.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/bec10fd3-7edc-453c-8d93-430f6c01aa68.jpg?x-bce-process=image/format,f_auto",
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T10:07:49.214Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx8tlihq-1b",
+   "title": "迈从 K99 V3 旗舰客制化键盘新增“桃啵啵”“芋啵啵”配色，首发 359 元",
+   "url": "https://www.ithome.com/1/037/115.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 12,
+     "url": "https://www.ithome.com/1/037/115.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/87e4a2f9-04ae-4f4b-bb86-bff4df2a923c.png",
+   "imageChecked": true,
+   "firstSeen": "2026-12-04T10:07:49.214Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx8tlihq-1c",
+   "title": "老板想7000块挖李佳琦",
+   "url": "https://s.weibo.com/weibo?q=%E8%80%81%E6%9D%BF%E6%83%B37000%E5%9D%97%E6%8C%96%E6%9D%8E%E4%BD%B3%E7%90%A6",
+   "tag": "新",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 1,
+     "url": "https://s.weibo.com/weibo?q=%E8%80%81%E6%9D%BF%E6%83%B37000%E5%9D%97%E6%8C%96%E6%9D%8E%E4%BD%B3%E7%90%A6",
+     "heat": "113.2万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-04T10:07:49.214Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx8tlihq-1d",
+   "title": "加油时不要让一次加满",
+   "url": "https://s.weibo.com/weibo?q=%23%E5%8A%A0%E6%B2%B9%E6%97%B6%E4%B8%8D%E8%A6%81%E8%AE%A9%E4%B8%80%E6%AC%A1%E5%8A%A0%E6%BB%A1%23",
+   "tag": "新",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 2,
+     "url": "https://s.weibo.com/weibo?q=%23%E5%8A%A0%E6%B2%B9%E6%97%B6%E4%B8%8D%E8%A6%81%E8%AE%A9%E4%B8%80%E6%AC%A1%E5%8A%A0%E6%BB%A1%23",
+     "heat": "81.3万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-04T10:07:49.214Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx8tlihq-1e",
+   "title": "良法善治",
+   "url": "https://s.weibo.com/weibo?q=%E8%89%AF%E6%B3%95%E5%96%84%E6%B2%BB",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 3,
+     "url": "https://s.weibo.com/weibo?q=%E8%89%AF%E6%B3%95%E5%96%84%E6%B2%BB",
+     "heat": "67.5万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-04T10:07:49.214Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx8tlihq-1f",
+   "title": "大范围雨雪天气即将到场",
+   "url": "https://s.weibo.com/weibo?q=%23%E5%A4%A7%E8%8C%83%E5%9B%B4%E9%9B%A8%E9%9B%AA%E5%A4%A9%E6%B0%94%E5%8D%B3%E5%B0%86%E5%88%B0%E5%9C%BA%23",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 4,
+     "url": "https://s.weibo.com/weibo?q=%23%E5%A4%A7%E8%8C%83%E5%9B%B4%E9%9B%A8%E9%9B%AA%E5%A4%A9%E6%B0%94%E5%8D%B3%E5%B0%86%E5%88%B0%E5%9C%BA%23",
+     "heat": "67.1万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-04T10:07:49.214Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx8tlihq-1g",
+   "title": "第一次见面他问生理期",
+   "url": "https://s.weibo.com/weibo?q=%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%A7%81%E9%9D%A2%E4%BB%96%E9%97%AE%E7%94%9F%E7%90%86%E6%9C%9F",
+   "tag": "新",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 5,
+     "url": "https://s.weibo.com/weibo?q=%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%A7%81%E9%9D%A2%E4%BB%96%E9%97%AE%E7%94%9F%E7%90%86%E6%9C%9F",
+     "heat": "63.2万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-04T10:07:49.214Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx8tlihq-1h",
+   "title": "A股调整原因只有5个字",
+   "url": "https://s.weibo.com/weibo?q=%23A%E8%82%A1%E8%B0%83%E6%95%B4%E5%8E%9F%E5%9B%A0%E5%8F%AA%E6%9C%895%E4%B8%AA%E5%AD%97%23",
+   "tag": "新",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 6,
+     "url": "https://s.weibo.com/weibo?q=%23A%E8%82%A1%E8%B0%83%E6%95%B4%E5%8E%9F%E5%9B%A0%E5%8F%AA%E6%9C%895%E4%B8%AA%E5%AD%97%23",
+     "heat": "44.2万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-04T10:07:49.214Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx8tlihq-1i",
+   "title": "蔡天凤案警员听到裁决后落泪",
+   "url": "https://s.weibo.com/weibo?q=%23%E8%94%A1%E5%A4%A9%E5%87%A4%E6%A1%88%E8%AD%A6%E5%91%98%E5%90%AC%E5%88%B0%E8%A3%81%E5%86%B3%E5%90%8E%E8%90%BD%E6%B3%AA%23",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 7,
+     "url": "https://s.weibo.com/weibo?q=%23%E8%94%A1%E5%A4%A9%E5%87%A4%E6%A1%88%E8%AD%A6%E5%91%98%E5%90%AC%E5%88%B0%E8%A3%81%E5%86%B3%E5%90%8E%E8%90%BD%E6%B3%AA%23",
+     "heat": "38.0万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-04T10:07:49.214Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx8tlihq-1j",
+   "title": "张钧甯雪地里的白月光",
+   "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E9%92%A7%E7%94%AF%E9%9B%AA%E5%9C%B0%E9%87%8C%E7%9A%84%E7%99%BD%E6%9C%88%E5%85%89%23",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 8,
+     "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E9%92%A7%E7%94%AF%E9%9B%AA%E5%9C%B0%E9%87%8C%E7%9A%84%E7%99%BD%E6%9C%88%E5%85%89%23",
+     "heat": "35.5万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-04T10:07:49.214Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx8tlihq-1k",
+   "title": "男子凌晨赤裸上身躺在小区后离世",
+   "url": "https://s.weibo.com/weibo?q=%23%E7%94%B7%E5%AD%90%E5%87%8C%E6%99%A8%E8%B5%A4%E8%A3%B8%E4%B8%8A%E8%BA%AB%E8%BA%BA%E5%9C%A8%E5%B0%8F%E5%8C%BA%E5%90%8E%E7%A6%BB%E4%B8%96%23",
+   "tag": "热",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 9,
+     "url": "https://s.weibo.com/weibo?q=%23%E7%94%B7%E5%AD%90%E5%87%8C%E6%99%A8%E8%B5%A4%E8%A3%B8%E4%B8%8A%E8%BA%AB%E8%BA%BA%E5%9C%A8%E5%B0%8F%E5%8C%BA%E5%90%8E%E7%A6%BB%E4%B8%96%23",
+     "heat": "35.5万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-04T10:07:49.214Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx8tlihq-1l",
+   "title": "九尾自愿签署不代表法院全额支持",
+   "url": "https://s.weibo.com/weibo?q=%23%E4%B9%9D%E5%B0%BE%E8%87%AA%E6%84%BF%E7%AD%BE%E7%BD%B2%E4%B8%8D%E4%BB%A3%E8%A1%A8%E6%B3%95%E9%99%A2%E5%85%A8%E9%A2%9D%E6%94%AF%E6%8C%81%23",
+   "tag": "新",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 10,
+     "url": "https://s.weibo.com/weibo?q=%23%E4%B9%9D%E5%B0%BE%E8%87%AA%E6%84%BF%E7%AD%BE%E7%BD%B2%E4%B8%8D%E4%BB%A3%E8%A1%A8%E6%B3%95%E9%99%A2%E5%85%A8%E9%A2%9D%E6%94%AF%E6%8C%81%23",
+     "heat": "32.2万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-04T10:07:49.214Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx8tlihq-1m",
+   "title": "张萌爸爸听到马天宇的语音很开心",
+   "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E8%90%8C%E7%88%B8%E7%88%B8%E5%90%AC%E5%88%B0%E9%A9%AC%E5%A4%A9%E5%AE%87%E7%9A%84%E8%AF%AD%E9%9F%B3%E5%BE%88%E5%BC%80%E5%BF%83%23",
+   "tag": "新",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 11,
+     "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E8%90%8C%E7%88%B8%E7%88%B8%E5%90%AC%E5%88%B0%E9%A9%AC%E5%A4%A9%E5%AE%87%E7%9A%84%E8%AF%AD%E9%9F%B3%E5%BE%88%E5%BC%80%E5%BF%83%23",
+     "heat": "31.0万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-04T10:07:49.214Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx8tlihq-1n",
+   "title": "两京十五日豆瓣分型",
+   "url": "https://s.weibo.com/weibo?q=%23%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%E8%B1%86%E7%93%A3%E5%88%86%E5%9E%8B%23",
+   "tag": "新",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 12,
+     "url": "https://s.weibo.com/weibo?q=%23%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%E8%B1%86%E7%93%A3%E5%88%86%E5%9E%8B%23",
+     "heat": "30.9万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-04T10:07:49.214Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx8tlihq-1o",
+   "title": "誓言铮铮 重温这神圣一刻",
+   "url": "https://m.baidu.com/s?word=%E8%AA%93%E8%A8%80%E9%93%AE%E9%93%AE+%E9%87%8D%E6%B8%A9%E8%BF%99%E7%A5%9E%E5%9C%A3%E4%B8%80%E5%88%BB&sa=fyb_news",
+   "tag": "置顶",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 1,
+     "url": "https://m.baidu.com/s?word=%E8%AA%93%E8%A8%80%E9%93%AE%E9%93%AE+%E9%87%8D%E6%B8%A9%E8%BF%99%E7%A5%9E%E5%9C%A3%E4%B8%80%E5%88%BB&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-04T10:07:49.214Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx8tlihq-1q",
+   "title": "蔡天凤案法官：这不是谋杀 是屠杀",
+   "url": "https://m.baidu.com/s?word=%E8%94%A1%E5%A4%A9%E5%87%A4%E6%A1%88%E6%B3%95%E5%AE%98%EF%BC%9A%E8%BF%99%E4%B8%8D%E6%98%AF%E8%B0%8B%E6%9D%80+%E6%98%AF%E5%B1%A0%E6%9D%80&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 3,
+     "url": "https://m.baidu.com/s?word=%E8%94%A1%E5%A4%A9%E5%87%A4%E6%A1%88%E6%B3%95%E5%AE%98%EF%BC%9A%E8%BF%99%E4%B8%8D%E6%98%AF%E8%B0%8B%E6%9D%80+%E6%98%AF%E5%B1%A0%E6%9D%80&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-04T10:07:49.214Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx8tlihq-1r",
+   "title": "中国的三张“身份牌”亮了",
+   "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%9B%BD%E7%9A%84%E4%B8%89%E5%BC%A0%E2%80%9C%E8%BA%AB%E4%BB%BD%E7%89%8C%E2%80%9D%E4%BA%AE%E4%BA%86&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 4,
+     "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%9B%BD%E7%9A%84%E4%B8%89%E5%BC%A0%E2%80%9C%E8%BA%AB%E4%BB%BD%E7%89%8C%E2%80%9D%E4%BA%AE%E4%BA%86&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-04T10:07:49.214Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx8tlihq-1s",
+   "title": "官方回应卖个人闲置品要交税",
+   "url": "https://m.baidu.com/s?word=%E5%AE%98%E6%96%B9%E5%9B%9E%E5%BA%94%E5%8D%96%E4%B8%AA%E4%BA%BA%E9%97%B2%E7%BD%AE%E5%93%81%E8%A6%81%E4%BA%A4%E7%A8%8E&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 5,
+     "url": "https://m.baidu.com/s?word=%E5%AE%98%E6%96%B9%E5%9B%9E%E5%BA%94%E5%8D%96%E4%B8%AA%E4%BA%BA%E9%97%B2%E7%BD%AE%E5%93%81%E8%A6%81%E4%BA%A4%E7%A8%8E&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-04T10:07:49.214Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx8tlihq-1t",
+   "title": "近百名挑山工抬1.5吨变压器上泰山",
+   "url": "https://m.baidu.com/s?word=%E8%BF%91%E7%99%BE%E5%90%8D%E6%8C%91%E5%B1%B1%E5%B7%A5%E6%8A%AC1.5%E5%90%A8%E5%8F%98%E5%8E%8B%E5%99%A8%E4%B8%8A%E6%B3%B0%E5%B1%B1&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 6,
+     "url": "https://m.baidu.com/s?word=%E8%BF%91%E7%99%BE%E5%90%8D%E6%8C%91%E5%B1%B1%E5%B7%A5%E6%8A%AC1.5%E5%90%A8%E5%8F%98%E5%8E%8B%E5%99%A8%E4%B8%8A%E6%B3%B0%E5%B1%B1&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-04T10:07:49.214Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx8tlihq-1u",
+   "title": "“南天门计划”将亮相珠海航展",
+   "url": "https://m.baidu.com/s?word=%E2%80%9C%E5%8D%97%E5%A4%A9%E9%97%A8%E8%AE%A1%E5%88%92%E2%80%9D%E5%B0%86%E4%BA%AE%E7%9B%B8%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 7,
+     "url": "https://m.baidu.com/s?word=%E2%80%9C%E5%8D%97%E5%A4%A9%E9%97%A8%E8%AE%A1%E5%88%92%E2%80%9D%E5%B0%86%E4%BA%AE%E7%9B%B8%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-04T10:07:49.214Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx8tlihq-1v",
+   "title": "中国中小学幼儿园教师1577万人",
+   "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%9B%BD%E4%B8%AD%E5%B0%8F%E5%AD%A6%E5%B9%BC%E5%84%BF%E5%9B%AD%E6%95%99%E5%B8%881577%E4%B8%87%E4%BA%BA&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 8,
+     "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%9B%BD%E4%B8%AD%E5%B0%8F%E5%AD%A6%E5%B9%BC%E5%84%BF%E5%9B%AD%E6%95%99%E5%B8%881577%E4%B8%87%E4%BA%BA&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-04T10:07:49.214Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx8tlihq-1w",
+   "title": "黎姿改名马黎珈而冠夫姓",
+   "url": "https://m.baidu.com/s?word=%E9%BB%8E%E5%A7%BF%E6%94%B9%E5%90%8D%E9%A9%AC%E9%BB%8E%E7%8F%88%E8%80%8C%E5%86%A0%E5%A4%AB%E5%A7%93&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 9,
+     "url": "https://m.baidu.com/s?word=%E9%BB%8E%E5%A7%BF%E6%94%B9%E5%90%8D%E9%A9%AC%E9%BB%8E%E7%8F%88%E8%80%8C%E5%86%A0%E5%A4%AB%E5%A7%93&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-04T10:07:49.214Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx8tlihq-1x",
+   "title": "许家印案 进入候选名单",
+   "url": "https://m.baidu.com/s?word=%E8%AE%B8%E5%AE%B6%E5%8D%B0%E6%A1%88+%E8%BF%9B%E5%85%A5%E5%80%99%E9%80%89%E5%90%8D%E5%8D%95&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 10,
+     "url": "https://m.baidu.com/s?word=%E8%AE%B8%E5%AE%B6%E5%8D%B0%E6%A1%88+%E8%BF%9B%E5%85%A5%E5%80%99%E9%80%89%E5%90%8D%E5%8D%95&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-04T10:07:49.214Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx8tlihq-1y",
+   "title": "歼-20A一出场就是满屏压迫感",
+   "url": "https://m.baidu.com/s?word=%E6%AD%BC-20A%E4%B8%80%E5%87%BA%E5%9C%BA%E5%B0%B1%E6%98%AF%E6%BB%A1%E5%B1%8F%E5%8E%8B%E8%BF%AB%E6%84%9F&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 11,
+     "url": "https://m.baidu.com/s?word=%E6%AD%BC-20A%E4%B8%80%E5%87%BA%E5%9C%BA%E5%B0%B1%E6%98%AF%E6%BB%A1%E5%B1%8F%E5%8E%8B%E8%BF%AB%E6%84%9F&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-04T10:07:49.214Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx8tlihq-1z",
+   "title": "开水烫一下餐具能杀菌？谣言",
+   "url": "https://m.baidu.com/s?word=%E5%BC%80%E6%B0%B4%E7%83%AB%E4%B8%80%E4%B8%8B%E9%A4%90%E5%85%B7%E8%83%BD%E6%9D%80%E8%8F%8C%EF%BC%9F%E8%B0%A3%E8%A8%80&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 12,
+     "url": "https://m.baidu.com/s?word=%E5%BC%80%E6%B0%B4%E7%83%AB%E4%B8%80%E4%B8%8B%E9%A4%90%E5%85%B7%E8%83%BD%E6%9D%80%E8%8F%8C%EF%BC%9F%E8%B0%A3%E8%A8%80&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-04T10:07:49.214Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx7yz9if-p",
+   "title": "SenseNova U1.6 Python 部署实战：从环境准备到生成第一张图",
+   "url": "https://juejin.cn/post/7714541774019067930",
+   "sources": [
+    {
+     "id": "juejin",
+     "rank": 1,
+     "url": "https://juejin.cn/post/7714541774019067930",
+     "heat": "7670 阅读"
+    }
+   ],
+   "imageChecked": true,
+   "firstSeen": "2026-12-03T19:50:42.663Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 5,
+   "heat": 17,
+   "previousHeat": 16,
+   "peakSources": 1
+  },
+  {
+   "id": "mx7yz9if-8",
+   "title": "Rex is now available to everyone",
+   "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+   "sources": [
+    {
+     "id": "hackernews",
+     "rank": 1,
+     "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+     "heat": "1040 points"
+    }
+   ],
+   "image": "https://www.superlogical.com/updates/rex-available-to-everyone/og.webp",
+   "imageChecked": true,
+   "firstSeen": "2026-12-03T19:50:42.663Z",
+   "lastSeen": "2026-12-04T19:21:23.787Z",
+   "polls": 3,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx7yz9if-2",
+   "title": "Cloudflare will be fully post-quantum in 2027",
+   "url": "https://blog.cloudflare.com/project-quantum-leap/",
+   "sources": [
+    {
+     "id": "hackernews",
+     "rank": 2,
+     "url": "https://blog.cloudflare.com/project-quantum-leap/",
+     "heat": "905 points"
+    }
+   ],
+   "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M8XW4A9XHK978VWC1J7FZFR2.01M8XW4AMK5YM74353F3PXW3B8.png",
+   "imageChecked": true,
+   "firstSeen": "2026-12-03T19:50:42.663Z",
+   "lastSeen": "2026-12-04T19:21:23.787Z",
+   "polls": 3,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx7yz9if-7",
+   "title": "How far behind are open-weight models?",
+   "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+   "sources": [
+    {
+     "id": "hackernews",
+     "rank": 3,
+     "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+     "heat": "787 points"
+    }
+   ],
+   "image": "https://sebastianraschka.com/images/blog/2026/how-far-behind-are-open-weight-models/open-weight-model-lag.webp",
+   "imageChecked": true,
+   "firstSeen": "2026-12-03T19:50:42.663Z",
+   "lastSeen": "2026-12-04T19:21:23.787Z",
+   "polls": 3,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx7yz9if-u",
+   "title": "一段 Kotlin 协程代码，藏着 5 个问题：你能发现几个？",
+   "url": "https://juejin.cn/post/7714182610776178728",
+   "sources": [
+    {
+     "id": "juejin",
+     "rank": 2,
+     "url": "https://juejin.cn/post/7714182610776178728",
+     "heat": "665 阅读"
+    }
+   ],
+   "imageChecked": true,
+   "firstSeen": "2026-12-03T19:50:42.663Z",
+   "lastSeen": "2026-12-04T19:21:23.787Z",
+   "polls": 3,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx7yz9if-y",
+   "title": "Flutter 奇葩 Bug：错过一次合成，后续每帧的 Raster 都顺带变慢？",
+   "url": "https://juejin.cn/post/7714239662873608230",
+   "sources": [
+    {
+     "id": "juejin",
+     "rank": 3,
+     "url": "https://juejin.cn/post/7714239662873608230",
+     "heat": "473 阅读"
+    }
+   ],
+   "imageChecked": true,
+   "firstSeen": "2026-12-03T19:50:42.663Z",
+   "lastSeen": "2026-12-04T19:21:23.787Z",
+   "polls": 3,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx7yz9if-5",
+   "title": "Prelude 9B open European model",
+   "url": "https://openeurollm.eu/blog/prelude-announcement",
+   "sources": [
+    {
+     "id": "hackernews",
+     "rank": 1,
+     "url": "https://openeurollm.eu/blog/prelude-announcement",
+     "heat": "894 points"
+    }
+   ],
+   "image": "https://openeurollm.eu/opengraph-image.jpg",
+   "imageChecked": true,
+   "firstSeen": "2026-12-03T19:50:42.663Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 2,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx7yz9if-6",
+   "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+   "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+   "sources": [
+    {
+     "id": "hackernews",
+     "rank": 7,
+     "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+     "heat": "500 points"
+    }
+   ],
+   "image": "https://opengraph.githubassets.com/f13db329bf38b5a0c7dd1a1b3bf2fb4c532e5d46e013d0680db19d71177267e2/MiniMax-AI/MiniMax-M4",
+   "imageChecked": true,
+   "firstSeen": "2026-12-03T19:50:42.663Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 2,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx7yz9if-9",
+   "title": "Laravel for COBOL",
+   "url": "https://github.com/pihedy/laravel-cobol",
+   "sources": [
+    {
+     "id": "hackernews",
+     "rank": 8,
+     "url": "https://github.com/pihedy/laravel-cobol",
+     "heat": "437 points"
+    }
+   ],
+   "image": "https://opengraph.githubassets.com/aff4a694d1973b00e46e36d2399de0bbc7a2b23f14f3d8c42c8f9dff87d8b92b/pihedy/laravel-cobol",
+   "imageChecked": true,
+   "firstSeen": "2026-12-03T19:50:42.663Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 2,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx7yz9if-q",
+   "title": "2027 年最火的 AI 项目出炉，No.1 易主！",
+   "url": "https://juejin.cn/post/7714586518954033192",
+   "sources": [
+    {
+     "id": "juejin",
+     "rank": 2,
+     "url": "https://juejin.cn/post/7714586518954033192",
+     "heat": "2884 阅读"
+    }
+   ],
+   "imageChecked": true,
+   "firstSeen": "2026-12-03T19:50:42.663Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 2,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx7yz9if-x",
+   "title": "AI 生成率进了 KPI，最慌的是写代码最快的人",
+   "url": "https://juejin.cn/post/7714530371635544064",
+   "sources": [
+    {
+     "id": "juejin",
+     "rank": 5,
+     "url": "https://juejin.cn/post/7714530371635544064",
+     "heat": "551 阅读"
+    }
+   ],
+   "imageChecked": true,
+   "firstSeen": "2026-12-03T19:50:42.663Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 2,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx7yz9if-1",
+   "title": "I wish we’d stop talking about how we’re going to cure cancer",
+   "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
+   "sources": [
+    {
+     "id": "hackernews",
+     "rank": 2,
+     "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
+     "heat": "1138 points"
+    }
+   ],
+   "imageChecked": true,
+   "firstSeen": "2026-12-03T19:50:42.663Z",
+   "lastSeen": "2026-12-03T19:50:42.663Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx7yz9if-3",
+   "title": "Anatomy of an AI Kill Chain",
+   "url": "https://ai-killchain.airwars.org",
+   "sources": [
+    {
+     "id": "hackernews",
+     "rank": 4,
+     "url": "https://ai-killchain.airwars.org",
+     "heat": "510 points"
+    }
+   ],
+   "imageChecked": true,
+   "firstSeen": "2026-12-03T19:50:42.663Z",
+   "lastSeen": "2026-12-03T19:50:42.663Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx7yz9if-4",
+   "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
+   "url": "https://www.grilled.media/feed-a-bee/",
+   "sources": [
+    {
+     "id": "hackernews",
+     "rank": 5,
+     "url": "https://www.grilled.media/feed-a-bee/",
+     "heat": "421 points"
+    }
+   ],
+   "image": "https://storage.ghost.io/c/29/e8/29e80d64-2cf5-435f-9e09-e2a1fb93997f/content/images/2026/11/feedabee_zoomed_out_55.png",
+   "imageChecked": true,
+   "firstSeen": "2026-12-03T19:50:42.663Z",
+   "lastSeen": "2026-12-03T19:50:42.663Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx7yz9if-a",
+   "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+   "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+   "sources": [
+    {
+     "id": "hackernews",
+     "rank": 11,
+     "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+     "heat": "226 points"
+    }
+   ],
+   "image": "https://opengraph.githubassets.com/72f00115e1e5543578a8ed0a6f8e9758c43eb7e77a5d179f3410aaf7d880544a/welcome-to-the-sunny-side/misa77",
+   "imageChecked": true,
+   "firstSeen": "2026-12-03T19:50:42.663Z",
+   "lastSeen": "2026-12-03T19:50:42.663Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx7yz9if-b",
+   "title": "Adobe Acrobat Pro 2020 perpetual license no longer supported",
+   "url": "https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778",
+   "sources": [
+    {
+     "id": "hackernews",
+     "rank": 12,
+     "url": "https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778",
+     "heat": "194 points"
+    }
+   ],
+   "image": "https://uploads-us-west-2.insided.com/adobedme-en/attachment/302a6295-016b-4b77-bf04-2613fd15db5c.png",
+   "imageChecked": true,
+   "firstSeen": "2026-12-03T19:50:42.663Z",
+   "lastSeen": "2026-12-03T19:50:42.663Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx7yz9if-v",
+   "title": "我给我的诗写了个后台，顺手写了 一个组件库ew-solid-ui",
+   "url": "https://juejin.cn/post/7714067225170853942",
+   "sources": [
+    {
+     "id": "juejin",
+     "rank": 8,
+     "url": "https://juejin.cn/post/7714067225170853942",
+     "heat": "581 阅读"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-03T19:50:42.663Z",
+   "lastSeen": "2026-12-03T19:50:42.663Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx7yz9if-w",
+   "title": "这 6 个 Gemini 命令，真给我用爽了",
+   "url": "https://juejin.cn/post/7713952547741138987",
+   "sources": [
+    {
+     "id": "juejin",
+     "rank": 9,
+     "url": "https://juejin.cn/post/7713952547741138987",
+     "heat": "581 阅读"
+    }
+   ],
+   "image": "https://cdn.jsdelivr.net/gh/doggaifan/picbed/gemini-cmds-u02-learn-done.png",
+   "imageChecked": true,
+   "firstSeen": "2026-12-03T19:50:42.663Z",
+   "lastSeen": "2026-12-03T19:50:42.663Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx7yz9if-z",
+   "title": "百炼成金！Rust 1.100.0 正式发布",
+   "url": "https://juejin.cn/post/7713791141141889059",
+   "sources": [
+    {
+     "id": "juejin",
+     "rank": 12,
+     "url": "https://juejin.cn/post/7713791141141889059",
+     "heat": "444 阅读"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-03T19:50:42.663Z",
+   "lastSeen": "2026-12-03T19:50:42.663Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx7yz9if-10",
+   "title": "EA《钢铁侠》首支官方预告片发布：游戏官宣已 4 年，计划 2027 年上架",
+   "url": "https://www.ithome.com/1/036/673.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 1,
+     "url": "https://www.ithome.com/1/036/673.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/b61869ed-3aa4-461d-bca1-4df2f32ef40c.jpg",
+   "imageChecked": true,
+   "firstSeen": "2026-12-03T19:50:42.663Z",
+   "lastSeen": "2026-12-03T19:50:42.663Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx7yz9if-11",
+   "title": "Epic 喜加一：《Strange Antiquities》游戏免费领，探索神秘文物揭开谜团",
+   "url": "https://www.ithome.com/1/036/671.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 2,
+     "url": "https://www.ithome.com/1/036/671.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/540af09b-78bc-4fed-b9a5-87bd9bc5e09d.png?x-bce-process=image/format,f_auto",
+   "imageChecked": true,
+   "firstSeen": "2026-12-03T19:50:42.663Z",
+   "lastSeen": "2026-12-03T19:50:42.663Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx7yz9if-12",
+   "title": "英特尔发布 Arc Pro B65 Super 工作站显卡：32GB 显存，最高 2.75GHz",
+   "url": "https://www.ithome.com/1/036/669.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 3,
+     "url": "https://www.ithome.com/1/036/669.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/103b0c44-e228-46b6-81e4-808b641eca00.jpg",
+   "imageChecked": true,
+   "firstSeen": "2026-12-03T19:50:42.663Z",
+   "lastSeen": "2026-12-03T19:50:42.663Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx7yz9if-13",
+   "title": "绿联 NAS 私有云官宣接入华为鸿蒙生态，适配 HarmonyOS 6.1.1 (24) 及以上系统",
+   "url": "https://www.ithome.com/1/036/668.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 4,
+     "url": "https://www.ithome.com/1/036/668.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/4dbb8451-5f21-4109-b607-7f2a91411cb2.jpg?x-bce-process=image/format,f_auto",
+   "imageChecked": true,
+   "firstSeen": "2026-12-03T19:50:42.663Z",
+   "lastSeen": "2026-12-03T19:50:42.663Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx7yz9if-14",
+   "title": "单次充电跑了 1002.98 公里，Lucid Gravity 纯电 SUV 刷新吉尼斯世界纪录",
+   "url": "https://www.ithome.com/1/036/665.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 5,
+     "url": "https://www.ithome.com/1/036/665.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/377e70f9-8e97-4b63-968f-b27b64007a50.png",
+   "imageChecked": true,
+   "firstSeen": "2026-12-03T19:50:42.663Z",
+   "lastSeen": "2026-12-03T19:50:42.663Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx7yz9if-15",
+   "title": "华为乾崑 11 月安全出行报告发布：辅助驾驶月活用户占比 94.5%，实时累计里程破 185 亿公里",
+   "url": "https://www.ithome.com/1/036/657.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 6,
+     "url": "https://www.ithome.com/1/036/657.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/89a14629-bb11-46a7-850f-fa79b67c1b25.png?x-bce-process=image/format,f_auto",
+   "imageChecked": true,
+   "firstSeen": "2026-12-03T19:50:42.663Z",
+   "lastSeen": "2026-12-03T19:50:42.663Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx7yz9if-16",
+   "title": "欧盟指控 Meta 未能有效打击诈骗广告，涉嫌违反《数字服务法》",
+   "url": "https://www.ithome.com/1/036/648.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 7,
+     "url": "https://www.ithome.com/1/036/648.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/b6178fa7-50bc-4ab8-8705-2806fb69f691.png",
+   "imageChecked": true,
+   "firstSeen": "2026-12-03T19:50:42.663Z",
+   "lastSeen": "2026-12-03T19:50:42.663Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx7yz9if-17",
+   "title": "微信安卓版 8.0.81 最新官方内测版下载发布",
+   "url": "https://www.ithome.com/1/036/647.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 8,
+     "url": "https://www.ithome.com/1/036/647.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2022/4/d612a258-250d-4852-908c-ad3413aaa709.jpg?x-bce-process=image/watermark,image_aW1nL3dhdGVybWFyay9xdy9xdzEzOC5wbmc=,g_7,x_14,y_14,a_0,t_100",
+   "imageChecked": true,
+   "firstSeen": "2026-12-03T19:50:42.663Z",
+   "lastSeen": "2026-12-03T19:50:42.663Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx7yz9if-18",
+   "title": "华为 WATCH 6 系列智能手表推 HarmonyOS 7.0.0.115 升级，支持表端接听 / 挂断微信来电",
+   "url": "https://www.ithome.com/1/036/646.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 9,
+     "url": "https://www.ithome.com/1/036/646.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/798554a1-772f-451a-bdd3-3a8d88d69035.jpg",
+   "imageChecked": true,
+   "firstSeen": "2026-12-03T19:50:42.663Z",
+   "lastSeen": "2026-12-03T19:50:42.663Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx7yz9if-19",
+   "title": "消息称字节跳动旗下头显 PICO Space Pro 由歌尔股份代工",
+   "url": "https://www.ithome.com/1/036/644.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 10,
+     "url": "https://www.ithome.com/1/036/644.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/d3d92f5d-6342-4196-9e96-b9dec6de80d0.jpg",
+   "imageChecked": true,
+   "firstSeen": "2026-12-03T19:50:42.663Z",
+   "lastSeen": "2026-12-03T19:50:42.663Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx7yz9if-1a",
+   "title": "Cloudflare 计划 2027 年全面转向后量子加密，比原计划提前两年",
+   "url": "https://www.ithome.com/1/036/643.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 11,
+     "url": "https://www.ithome.com/1/036/643.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/8cef79dc-2b55-4713-8d72-9b3b27cb4432.png",
+   "imageChecked": true,
+   "firstSeen": "2026-12-03T19:50:42.663Z",
+   "lastSeen": "2026-12-03T19:50:42.663Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx7yz9if-1b",
+   "title": "自动锁敌、自动击发、自动毁伤！我国自研新一代智能化枪械亮相航展，网友直呼开挂了",
+   "url": "https://www.ithome.com/1/036/642.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 12,
+     "url": "https://www.ithome.com/1/036/642.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/77a896ff-f9ad-4358-a51d-c5b7bb610a47.jpg",
+   "imageChecked": true,
+   "firstSeen": "2026-12-03T19:50:42.663Z",
+   "lastSeen": "2026-12-03T19:50:42.663Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx7yz9if-1e",
+   "title": "法润青春宪在启程",
+   "url": "https://s.weibo.com/weibo?q=%E6%B3%95%E6%B6%A6%E9%9D%92%E6%98%A5%E5%AE%AA%E5%9C%A8%E5%90%AF%E7%A8%8B",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 3,
+     "url": "https://s.weibo.com/weibo?q=%E6%B3%95%E6%B6%A6%E9%9D%92%E6%98%A5%E5%AE%AA%E5%9C%A8%E5%90%AF%E7%A8%8B",
+     "heat": "6.8万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-03T19:50:42.663Z",
+   "lastSeen": "2026-12-03T19:50:42.663Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx7yz9if-1f",
+   "title": "爱情公寓AI短片作者向娄艺潇道歉",
+   "url": "https://s.weibo.com/weibo?q=%23%E7%88%B1%E6%83%85%E5%85%AC%E5%AF%93AI%E7%9F%AD%E7%89%87%E4%BD%9C%E8%80%85%E5%90%91%E5%A8%84%E8%89%BA%E6%BD%87%E9%81%93%E6%AD%89%23",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 4,
+     "url": "https://s.weibo.com/weibo?q=%23%E7%88%B1%E6%83%85%E5%85%AC%E5%AF%93AI%E7%9F%AD%E7%89%87%E4%BD%9C%E8%80%85%E5%90%91%E5%A8%84%E8%89%BA%E6%BD%87%E9%81%93%E6%AD%89%23",
+     "heat": "6.1万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-03T19:50:42.663Z",
+   "lastSeen": "2026-12-03T19:50:42.663Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx7yz9if-1g",
+   "title": "红楼梦的小戏骨们就这样暴力长开",
+   "url": "https://s.weibo.com/weibo?q=%23%E7%BA%A2%E6%A5%BC%E6%A2%A6%E7%9A%84%E5%B0%8F%E6%88%8F%E9%AA%A8%E4%BB%AC%E5%B0%B1%E8%BF%99%E6%A0%B7%E6%9A%B4%E5%8A%9B%E9%95%BF%E5%BC%80%23",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 5,
+     "url": "https://s.weibo.com/weibo?q=%23%E7%BA%A2%E6%A5%BC%E6%A2%A6%E7%9A%84%E5%B0%8F%E6%88%8F%E9%AA%A8%E4%BB%AC%E5%B0%B1%E8%BF%99%E6%A0%B7%E6%9A%B4%E5%8A%9B%E9%95%BF%E5%BC%80%23",
+     "heat": "6.1万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-03T19:50:42.663Z",
+   "lastSeen": "2026-12-03T19:50:42.663Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx7yz9if-1h",
+   "title": "中戏演员说600一天没法接",
+   "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E6%88%8F%E6%BC%94%E5%91%98%E8%AF%B4600%E4%B8%80%E5%A4%A9%E6%B2%A1%E6%B3%95%E6%8E%A5",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 6,
+     "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E6%88%8F%E6%BC%94%E5%91%98%E8%AF%B4600%E4%B8%80%E5%A4%A9%E6%B2%A1%E6%B3%95%E6%8E%A5",
+     "heat": "6.1万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-03T19:50:42.663Z",
+   "lastSeen": "2026-12-03T19:50:42.663Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx7yz9if-1i",
+   "title": "央视见证领克10硬核防护",
+   "url": "https://s.weibo.com/weibo?q=%23%E5%A4%AE%E8%A7%86%E8%A7%81%E8%AF%81%E9%A2%86%E5%85%8B10%E7%A1%AC%E6%A0%B8%E9%98%B2%E6%8A%A4%23",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 7,
+     "url": "https://s.weibo.com/weibo?q=%23%E5%A4%AE%E8%A7%86%E8%A7%81%E8%AF%81%E9%A2%86%E5%85%8B10%E7%A1%AC%E6%A0%B8%E9%98%B2%E6%8A%A4%23",
+     "heat": "5.9万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-03T19:50:42.663Z",
+   "lastSeen": "2026-12-03T19:50:42.663Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx7yz9if-1j",
+   "title": "Viper与BLG的约定",
+   "url": "https://s.weibo.com/weibo?q=%23Viper%E4%B8%8EBLG%E7%9A%84%E7%BA%A6%E5%AE%9A%23",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 8,
+     "url": "https://s.weibo.com/weibo?q=%23Viper%E4%B8%8EBLG%E7%9A%84%E7%BA%A6%E5%AE%9A%23",
+     "heat": "5.9万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-03T19:50:42.663Z",
+   "lastSeen": "2026-12-03T19:50:42.663Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx7yz9if-1k",
+   "title": "奶茶大战又要来了吗",
+   "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B6%E8%8C%B6%E5%A4%A7%E6%88%98%E5%8F%88%E8%A6%81%E6%9D%A5%E4%BA%86%E5%90%97%23",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 9,
+     "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B6%E8%8C%B6%E5%A4%A7%E6%88%98%E5%8F%88%E8%A6%81%E6%9D%A5%E4%BA%86%E5%90%97%23",
+     "heat": "5.1万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-03T19:50:42.663Z",
+   "lastSeen": "2026-12-03T19:50:42.663Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx7yz9if-1l",
+   "title": "GTA6被曝涉台错误标识后仍未修改",
+   "url": "https://s.weibo.com/weibo?q=%23GTA6%E8%A2%AB%E6%9B%9D%E6%B6%89%E5%8F%B0%E9%94%99%E8%AF%AF%E6%A0%87%E8%AF%86%E5%90%8E%E4%BB%8D%E6%9C%AA%E4%BF%AE%E6%94%B9%23",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 10,
+     "url": "https://s.weibo.com/weibo?q=%23GTA6%E8%A2%AB%E6%9B%9D%E6%B6%89%E5%8F%B0%E9%94%99%E8%AF%AF%E6%A0%87%E8%AF%86%E5%90%8E%E4%BB%8D%E6%9C%AA%E4%BF%AE%E6%94%B9%23",
+     "heat": "5.0万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-03T19:50:42.663Z",
+   "lastSeen": "2026-12-03T19:50:42.663Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx7yz9if-1m",
+   "title": "睡前9分钟修复皮质醇快速入睡",
+   "url": "https://s.weibo.com/weibo?q=%23%E7%9D%A1%E5%89%8D9%E5%88%86%E9%92%9F%E4%BF%AE%E5%A4%8D%E7%9A%AE%E8%B4%A8%E9%86%87%E5%BF%AB%E9%80%9F%E5%85%A5%E7%9D%A1%23",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 11,
+     "url": "https://s.weibo.com/weibo?q=%23%E7%9D%A1%E5%89%8D9%E5%88%86%E9%92%9F%E4%BF%AE%E5%A4%8D%E7%9A%AE%E8%B4%A8%E9%86%87%E5%BF%AB%E9%80%9F%E5%85%A5%E7%9D%A1%23",
+     "heat": "4.2万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-03T19:50:42.663Z",
+   "lastSeen": "2026-12-03T19:50:42.663Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx7yz9if-1n",
+   "title": "那威去世",
+   "url": "https://s.weibo.com/weibo?q=%23%E9%82%A3%E5%A8%81%E5%8E%BB%E4%B8%96%23",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 12,
+     "url": "https://s.weibo.com/weibo?q=%23%E9%82%A3%E5%A8%81%E5%8E%BB%E4%B8%96%23",
+     "heat": "4.2万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-03T19:50:42.663Z",
+   "lastSeen": "2026-12-03T19:50:42.663Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx7yz9if-1o",
+   "title": "总书记多次引用这句诗",
+   "url": "https://m.baidu.com/s?word=%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%A4%9A%E6%AC%A1%E5%BC%95%E7%94%A8%E8%BF%99%E5%8F%A5%E8%AF%97&sa=fyb_news",
+   "tag": "置顶",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 1,
+     "url": "https://m.baidu.com/s?word=%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%A4%9A%E6%AC%A1%E5%BC%95%E7%94%A8%E8%BF%99%E5%8F%A5%E8%AF%97&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-03T19:50:42.663Z",
+   "lastSeen": "2026-12-03T19:50:42.663Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx7yz9if-1p",
+   "title": "“五险一金”升级为“六险一金”",
+   "url": "https://m.baidu.com/s?word=%E2%80%9C%E4%BA%94%E9%99%A9%E4%B8%80%E9%87%91%E2%80%9D%E5%8D%87%E7%BA%A7%E4%B8%BA%E2%80%9C%E5%85%AD%E9%99%A9%E4%B8%80%E9%87%91%E2%80%9D&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 2,
+     "url": "https://m.baidu.com/s?word=%E2%80%9C%E4%BA%94%E9%99%A9%E4%B8%80%E9%87%91%E2%80%9D%E5%8D%87%E7%BA%A7%E4%B8%BA%E2%80%9C%E5%85%AD%E9%99%A9%E4%B8%80%E9%87%91%E2%80%9D&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-03T19:50:42.663Z",
+   "lastSeen": "2026-12-03T19:50:42.663Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx7yz9if-1q",
+   "title": "成都：已全域取消“积分落户”",
+   "url": "https://m.baidu.com/s?word=%E6%88%90%E9%83%BD%EF%BC%9A%E5%B7%B2%E5%85%A8%E5%9F%9F%E5%8F%96%E6%B6%88%E2%80%9C%E7%A7%AF%E5%88%86%E8%90%BD%E6%88%B7%E2%80%9D&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 3,
+     "url": "https://m.baidu.com/s?word=%E6%88%90%E9%83%BD%EF%BC%9A%E5%B7%B2%E5%85%A8%E5%9F%9F%E5%8F%96%E6%B6%88%E2%80%9C%E7%A7%AF%E5%88%86%E8%90%BD%E6%88%B7%E2%80%9D&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-03T19:50:42.663Z",
+   "lastSeen": "2026-12-03T19:50:42.663Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx7yz9if-1r",
+   "title": "“中餐”申遗成功 都经历了什么",
+   "url": "https://m.baidu.com/s?word=%E2%80%9C%E4%B8%AD%E9%A4%90%E2%80%9D%E7%94%B3%E9%81%97%E6%88%90%E5%8A%9F+%E9%83%BD%E7%BB%8F%E5%8E%86%E4%BA%86%E4%BB%80%E4%B9%88&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 4,
+     "url": "https://m.baidu.com/s?word=%E2%80%9C%E4%B8%AD%E9%A4%90%E2%80%9D%E7%94%B3%E9%81%97%E6%88%90%E5%8A%9F+%E9%83%BD%E7%BB%8F%E5%8E%86%E4%BA%86%E4%BB%80%E4%B9%88&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-03T19:50:42.663Z",
+   "lastSeen": "2026-12-03T19:50:42.663Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx7yz9if-1s",
+   "title": "全球最轻大口径机枪亮相中国航展",
+   "url": "https://m.baidu.com/s?word=%E5%85%A8%E7%90%83%E6%9C%80%E8%BD%BB%E5%A4%A7%E5%8F%A3%E5%BE%84%E6%9C%BA%E6%9E%AA%E4%BA%AE%E7%9B%B8%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 5,
+     "url": "https://m.baidu.com/s?word=%E5%85%A8%E7%90%83%E6%9C%80%E8%BD%BB%E5%A4%A7%E5%8F%A3%E5%BE%84%E6%9C%BA%E6%9E%AA%E4%BA%AE%E7%9B%B8%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-03T19:50:42.663Z",
+   "lastSeen": "2026-12-03T19:50:42.663Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx7yz9if-1t",
+   "title": "“八步赶蝉”步法走红",
+   "url": "https://m.baidu.com/s?word=%E2%80%9C%E5%85%AB%E6%AD%A5%E8%B5%B6%E8%9D%89%E2%80%9D%E6%AD%A5%E6%B3%95%E8%B5%B0%E7%BA%A2&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 6,
+     "url": "https://m.baidu.com/s?word=%E2%80%9C%E5%85%AB%E6%AD%A5%E8%B5%B6%E8%9D%89%E2%80%9D%E6%AD%A5%E6%B3%95%E8%B5%B0%E7%BA%A2&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-03T19:50:42.663Z",
+   "lastSeen": "2026-12-03T19:50:42.663Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx7yz9if-1u",
+   "title": "西部第一大省再迎新机场",
+   "url": "https://m.baidu.com/s?word=%E8%A5%BF%E9%83%A8%E7%AC%AC%E4%B8%80%E5%A4%A7%E7%9C%81%E5%86%8D%E8%BF%8E%E6%96%B0%E6%9C%BA%E5%9C%BA&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 7,
+     "url": "https://m.baidu.com/s?word=%E8%A5%BF%E9%83%A8%E7%AC%AC%E4%B8%80%E5%A4%A7%E7%9C%81%E5%86%8D%E8%BF%8E%E6%96%B0%E6%9C%BA%E5%9C%BA&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-03T19:50:42.663Z",
+   "lastSeen": "2026-12-03T19:50:42.663Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx7yz9if-1v",
+   "title": "斯诺克英锦赛丁俊晖VS吴宜泽",
+   "url": "https://m.baidu.com/s?word=%E6%96%AF%E8%AF%BA%E5%85%8B%E8%8B%B1%E9%94%A6%E8%B5%9B%E4%B8%81%E4%BF%8A%E6%99%96VS%E5%90%B4%E5%AE%9C%E6%B3%BD&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 8,
+     "url": "https://m.baidu.com/s?word=%E6%96%AF%E8%AF%BA%E5%85%8B%E8%8B%B1%E9%94%A6%E8%B5%9B%E4%B8%81%E4%BF%8A%E6%99%96VS%E5%90%B4%E5%AE%9C%E6%B3%BD&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-03T19:50:42.663Z",
+   "lastSeen": "2026-12-03T19:50:42.663Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx7yz9if-1w",
+   "title": "金正恩逛天津 满满的松弛感",
+   "url": "https://m.baidu.com/s?word=%E9%87%91%E6%AD%A3%E6%81%A9%E9%80%9B%E5%A4%A9%E6%B4%A5+%E6%BB%A1%E6%BB%A1%E7%9A%84%E6%9D%BE%E5%BC%9B%E6%84%9F&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 9,
+     "url": "https://m.baidu.com/s?word=%E9%87%91%E6%AD%A3%E6%81%A9%E9%80%9B%E5%A4%A9%E6%B4%A5+%E6%BB%A1%E6%BB%A1%E7%9A%84%E6%9D%BE%E5%BC%9B%E6%84%9F&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-03T19:50:42.663Z",
+   "lastSeen": "2026-12-03T19:50:42.663Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx7yz9if-1x",
+   "title": "那威是中国连珠开拓者",
+   "url": "https://m.baidu.com/s?word=%E9%82%A3%E5%A8%81%E6%98%AF%E4%B8%AD%E5%9B%BD%E8%BF%9E%E7%8F%A0%E5%BC%80%E6%8B%93%E8%80%85&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 10,
+     "url": "https://m.baidu.com/s?word=%E9%82%A3%E5%A8%81%E6%98%AF%E4%B8%AD%E5%9B%BD%E8%BF%9E%E7%8F%A0%E5%BC%80%E6%8B%93%E8%80%85&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-03T19:50:42.663Z",
+   "lastSeen": "2026-12-03T19:50:42.663Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx7yz9if-1y",
+   "title": "金正恩参观天津随行人员一路记笔记",
+   "url": "https://m.baidu.com/s?word=%E9%87%91%E6%AD%A3%E6%81%A9%E5%8F%82%E8%A7%82%E5%A4%A9%E6%B4%A5%E9%9A%8F%E8%A1%8C%E4%BA%BA%E5%91%98%E4%B8%80%E8%B7%AF%E8%AE%B0%E7%AC%94%E8%AE%B0&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 11,
+     "url": "https://m.baidu.com/s?word=%E9%87%91%E6%AD%A3%E6%81%A9%E5%8F%82%E8%A7%82%E5%A4%A9%E6%B4%A5%E9%9A%8F%E8%A1%8C%E4%BA%BA%E5%91%98%E4%B8%80%E8%B7%AF%E8%AE%B0%E7%AC%94%E8%AE%B0&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-03T19:50:42.663Z",
+   "lastSeen": "2026-12-03T19:50:42.663Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx7yz9if-1z",
+   "title": "河南一地猪瘟致大量生猪死亡？不实",
+   "url": "https://m.baidu.com/s?word=%E6%B2%B3%E5%8D%97%E4%B8%80%E5%9C%B0%E7%8C%AA%E7%98%9F%E8%87%B4%E5%A4%A7%E9%87%8F%E7%94%9F%E7%8C%AA%E6%AD%BB%E4%BA%A1%EF%BC%9F%E4%B8%8D%E5%AE%9E&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 12,
+     "url": "https://m.baidu.com/s?word=%E6%B2%B3%E5%8D%97%E4%B8%80%E5%9C%B0%E7%8C%AA%E7%98%9F%E8%87%B4%E5%A4%A7%E9%87%8F%E7%94%9F%E7%8C%AA%E6%AD%BB%E4%BA%A1%EF%BC%9F%E4%B8%8D%E5%AE%9E&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-03T19:50:42.663Z",
+   "lastSeen": "2026-12-03T19:50:42.663Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx6fuwi1-1l",
+   "title": "曝后会友期制片人被领导骂了",
+   "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E5%88%B6%E7%89%87%E4%BA%BA%E8%A2%AB%E9%A2%86%E5%AF%BC%E9%AA%82%E4%BA%86%23",
+   "tag": "热",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 12,
+     "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E5%88%B6%E7%89%87%E4%BA%BA%E8%A2%AB%E9%A2%86%E5%AF%BC%E9%AA%82%E4%BA%86%23",
+     "heat": "7.6万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-02T18:07:40.297Z",
+   "lastSeen": "2026-12-04T19:21:23.787Z",
+   "polls": 3,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx6fuwi1-v",
+   "title": "当 99% 的代码由 AI 编写，Code Review 该怎么做？",
+   "url": "https://juejin.cn/post/7714193142933340198",
+   "sources": [
+    {
+     "id": "juejin",
+     "rank": 3,
+     "url": "https://juejin.cn/post/7714193142933340198",
+     "heat": "1823 阅读"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-02T18:07:40.297Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 3,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx6fuwi1-5",
+   "title": "NSA advises immediate transition to post-quantum cryptography",
+   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+   "sources": [
+    {
+     "id": "hackernews",
+     "rank": 1,
+     "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+     "heat": "2662 points"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-02T18:07:40.297Z",
+   "lastSeen": "2026-12-03T19:50:42.663Z",
+   "polls": 2,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx6fuwi1-z",
+   "title": "我把项目里的 Zustand 全删了：代码量减半，Bug 少了，性能还起飞了",
+   "url": "https://juejin.cn/post/7713952547741384747",
+   "sources": [
+    {
+     "id": "juejin",
+     "rank": 5,
+     "url": "https://juejin.cn/post/7713952547741384747",
+     "heat": "845 阅读"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-02T18:07:40.297Z",
+   "lastSeen": "2026-12-03T19:50:42.663Z",
+   "polls": 2,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx6fuwi1-y",
+   "title": "Redis中的10种高级用法，直接起飞",
+   "url": "https://juejin.cn/post/7714031904496451635",
+   "sources": [
+    {
+     "id": "juejin",
+     "rank": 6,
+     "url": "https://juejin.cn/post/7714031904496451635",
+     "heat": "747 阅读"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-02T18:07:40.297Z",
+   "lastSeen": "2026-12-03T19:50:42.663Z",
+   "polls": 2,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx6fuwi1-4",
+   "title": "Don't Trust People Who Talk Like This",
+   "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+   "sources": [
+    {
+     "id": "hackernews",
+     "rank": 5,
+     "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+     "heat": "647 points"
+    }
+   ],
+   "image": "https://substackcdn.com/image/fetch/$s_!XpbK!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2c709231-b6c6-428f-a67c-1b6b34e25962_1282x1062.png",
+   "imageChecked": true,
+   "firstSeen": "2026-12-02T18:07:40.297Z",
+   "lastSeen": "2026-12-02T18:07:40.297Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx6fuwi1-6",
+   "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+   "url": "https://deepmind.google/models/gemma/cellgemma/",
+   "sources": [
+    {
+     "id": "hackernews",
+     "rank": 7,
+     "url": "https://deepmind.google/models/gemma/cellgemma/",
+     "heat": "495 points"
+    }
+   ],
+   "image": "https://lh3.googleusercontent.com/dx8D1AVx4eTs-7c1ZIPeKUgPIcEnb4xjJXrYlbS_caoIxlLWYgv6f40JvHZX9HKwEmqll_PMOpaa0PeyIbxhUcakwEw7v5-sOn0aE13pRuxJl9Db_kw=w1440-h810-n-nu",
+   "imageChecked": true,
+   "firstSeen": "2026-12-02T18:07:40.297Z",
+   "lastSeen": "2026-12-02T18:07:40.297Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx6fuwi1-7",
+   "title": "Code-driven AI illustrations are more useful than images from image models",
+   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "sources": [
+    {
+     "id": "hackernews",
+     "rank": 8,
+     "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+     "heat": "418 points"
+    }
+   ],
+   "image": "https://static.simonwillison.net/static/2026/kakapo-design-card.webp",
+   "imageChecked": true,
+   "firstSeen": "2026-12-02T18:07:40.297Z",
+   "lastSeen": "2026-12-02T18:07:40.297Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx6fuwi1-8",
+   "title": "Objections to \"AI\"",
+   "url": "https://eugenrochko.com/robots",
+   "sources": [
+    {
+     "id": "hackernews",
+     "rank": 9,
+     "url": "https://eugenrochko.com/robots",
+     "heat": "405 points"
+    }
+   ],
+   "image": "https://eugenrochko.com/opengraph-image.jpeg?opengraph-image.07v9rr12zowjj.jpeg",
+   "imageChecked": true,
+   "firstSeen": "2026-12-02T18:07:40.297Z",
+   "lastSeen": "2026-12-02T18:07:40.297Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx6fuwi1-9",
+   "title": "ATProto's private data protocol is now in beta",
+   "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+   "sources": [
+    {
+     "id": "hackernews",
+     "rank": 10,
+     "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+     "heat": "392 points"
+    }
+   ],
+   "image": "https://atproto.com/-/blog/the-spaces-public-beta-is-now-live/opengraph-image.png?fb7dad7b61209b4b",
+   "imageChecked": true,
+   "firstSeen": "2026-12-02T18:07:40.297Z",
+   "lastSeen": "2026-12-02T18:07:40.297Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx6fuwi1-a",
+   "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+   "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+   "sources": [
+    {
+     "id": "hackernews",
+     "rank": 11,
+     "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+     "heat": "359 points"
+    }
+   ],
+   "image": "https://today.ucsd.edu/teaser_uploads/_social/iStock-Gorodenkoff-videogames-teaser-1200x628.png",
+   "imageChecked": true,
+   "firstSeen": "2026-12-02T18:07:40.297Z",
+   "lastSeen": "2026-12-02T18:07:40.297Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx6fuwi1-b",
+   "title": "OpenMono: The open-source mono font",
+   "url": "https://openmono.com/",
+   "sources": [
+    {
+     "id": "hackernews",
+     "rank": 12,
+     "url": "https://openmono.com/",
+     "heat": "330 points"
+    }
+   ],
+   "image": "https://openmono.com/og/en.png?v=3ad14120",
+   "imageChecked": true,
+   "firstSeen": "2026-12-02T18:07:40.297Z",
+   "lastSeen": "2026-12-02T18:07:40.297Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx6fuwi1-x",
+   "title": "掘金AI用量迎来重大更新!全新AI用量",
+   "url": "https://juejin.cn/post/7713760071533101107",
+   "sources": [
+    {
+     "id": "juejin",
+     "rank": 10,
+     "url": "https://juejin.cn/post/7713760071533101107",
+     "heat": "509 阅读"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-02T18:07:40.297Z",
+   "lastSeen": "2026-12-02T18:07:40.297Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx6fuwi1-10",
+   "title": "谷歌发布 Gemini 4 Live / Translate 模型：延迟大降，新增 2000+ 预设语音",
+   "url": "https://www.ithome.com/1/036/051.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 1,
+     "url": "https://www.ithome.com/1/036/051.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/e1310e25-349e-4d18-938d-f98c2b2aa070.jpg",
+   "imageChecked": true,
+   "firstSeen": "2026-12-02T18:07:40.297Z",
+   "lastSeen": "2026-12-02T18:07:40.297Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx6fuwi1-11",
+   "title": "鸿蒙出海加速：华为海外官宣 HarmonyOS 终端设备数突破 1 亿",
+   "url": "https://www.ithome.com/1/036/049.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 2,
+     "url": "https://www.ithome.com/1/036/049.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/3cf1eda2-6b2b-4d44-8d43-815208a0e1f5.png?x-bce-process=image/format,f_auto",
+   "imageChecked": true,
+   "firstSeen": "2026-12-02T18:07:40.297Z",
+   "lastSeen": "2026-12-02T18:07:40.297Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx6fuwi1-12",
+   "title": "男子与 Claude 聊天时扬言要炸毁 Anthropic 总部，FBI 跨国通知韩国警方出动",
+   "url": "https://www.ithome.com/1/036/048.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 3,
+     "url": "https://www.ithome.com/1/036/048.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/440a15cb-38f0-4b52-913f-ebc782e42639.jpg",
+   "imageChecked": true,
+   "firstSeen": "2026-12-02T18:07:40.297Z",
+   "lastSeen": "2026-12-02T18:07:40.297Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx6fuwi1-13",
+   "title": "华为余承东重申：鸿蒙生态建设是一场没有终点的马拉松",
+   "url": "https://www.ithome.com/1/036/047.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 4,
+     "url": "https://www.ithome.com/1/036/047.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/936f1790-9331-4e3e-b8f3-ab8176a1ad5f.jpg?x-bce-process=image/format,f_auto",
+   "imageChecked": true,
+   "firstSeen": "2026-12-02T18:07:40.297Z",
+   "lastSeen": "2026-12-02T18:07:40.297Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx6fuwi1-14",
+   "title": "欧盟 AI 脱衣禁令今日起生效，违规最高罚款 3500 万欧元或年营业额的 7%",
+   "url": "https://www.ithome.com/1/036/046.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 5,
+     "url": "https://www.ithome.com/1/036/046.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/f2cd9dbc-91e5-49a4-a6cf-7ad64ca3c942.png",
+   "imageChecked": true,
+   "firstSeen": "2026-12-02T18:07:40.297Z",
+   "lastSeen": "2026-12-02T18:07:40.297Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx6fuwi1-15",
+   "title": "《地铁 2039》18 分钟实机演示公布：首次展示游戏 UI，完整关卡预计需 3~4 小时",
+   "url": "https://www.ithome.com/1/036/045.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 6,
+     "url": "https://www.ithome.com/1/036/045.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/8d77b50e-4fdd-4919-aab3-502d9388b381.jpg",
+   "imageChecked": true,
+   "firstSeen": "2026-12-02T18:07:40.297Z",
+   "lastSeen": "2026-12-02T18:07:40.297Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx6fuwi1-16",
+   "title": "小米科技盛会米粉招募开启，届时有望发布 Xiaomi 18 标准版手机",
+   "url": "https://www.ithome.com/1/036/044.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 7,
+     "url": "https://www.ithome.com/1/036/044.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/11e86b46-1796-49c6-b1c0-297f9343a416.jpg",
+   "imageChecked": true,
+   "firstSeen": "2026-12-02T18:07:40.297Z",
+   "lastSeen": "2026-12-02T18:07:40.297Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx6fuwi1-17",
+   "title": "《腐烂国度 3》游戏 2027 年 3 月 2 日开启抢先体验，开发商 Undead Labs 已找到新发行商",
+   "url": "https://www.ithome.com/1/036/043.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 8,
+     "url": "https://www.ithome.com/1/036/043.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/85637175-257c-4a99-bdea-45cf02632913.jpg",
+   "imageChecked": true,
+   "firstSeen": "2026-12-02T18:07:40.297Z",
+   "lastSeen": "2026-12-02T18:07:40.297Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx6fuwi1-18",
+   "title": "OpenAI 宣布 ChatGPT 支持查找电影、演唱会等线下活动，还可绕过经销商直接购买礼品卡",
+   "url": "https://www.ithome.com/1/036/042.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 9,
+     "url": "https://www.ithome.com/1/036/042.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/686862d4-dabb-43a6-8a25-9cecf8389368.png",
+   "imageChecked": true,
+   "firstSeen": "2026-12-02T18:07:40.297Z",
+   "lastSeen": "2026-12-02T18:07:40.297Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx6fuwi1-19",
+   "title": "右舵版理想 MEGA 12 月 9 日登陆香港",
+   "url": "https://www.ithome.com/1/036/041.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 10,
+     "url": "https://www.ithome.com/1/036/041.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/ae488353-c449-4256-a779-1a07eb8b4d28.png",
+   "imageChecked": true,
+   "firstSeen": "2026-12-02T18:07:40.297Z",
+   "lastSeen": "2026-12-02T18:07:40.297Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx6fuwi1-1a",
+   "title": "余承东透露 2019 年遭遇制裁后，华为海外安卓和国内 Windows 使用都受到限制",
+   "url": "https://www.ithome.com/1/036/039.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 11,
+     "url": "https://www.ithome.com/1/036/039.htm"
+    }
+   ],
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/9bc711cf-5251-4f07-ac77-e5c6b0fe27d8.png?x-bce-process=image/format,f_auto/auto-orient,o_1",
+   "imageChecked": true,
+   "firstSeen": "2026-12-02T18:07:40.297Z",
+   "lastSeen": "2026-12-02T18:07:40.297Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx6fuwi1-1b",
+   "title": "比亚迪确认方程豹钛 6 明年上半年推出：主打城市轻越野，方程 SL 定位大型轿车",
+   "url": "https://www.ithome.com/1/036/038.htm",
+   "sources": [
+    {
+     "id": "ithome",
+     "rank": 12,
+     "url": "https://www.ithome.com/1/036/038.htm"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-02T18:07:40.297Z",
+   "lastSeen": "2026-12-02T18:07:40.297Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx6fuwi1-1c",
+   "title": "华为超6.1万名员工工资升一等",
+   "url": "https://s.weibo.com/weibo?q=%E5%8D%8E%E4%B8%BA6%E4%B8%87%E5%91%98%E5%B7%A5%E5%B7%A5%E8%B5%84%E5%8D%87%E4%B8%80%E7%AD%89",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 1,
+     "url": "https://s.weibo.com/weibo?q=%E5%8D%8E%E4%B8%BA6%E4%B8%87%E5%91%98%E5%B7%A5%E5%B7%A5%E8%B5%84%E5%8D%87%E4%B8%80%E7%AD%89",
+     "heat": "25.8万"
+    },
+    {
+     "id": "baidu",
+     "rank": 2,
+     "url": "https://m.baidu.com/s?word=%E5%8D%8E%E4%B8%BA%E8%B6%856.1%E4%B8%87%E5%90%8D%E5%91%98%E5%B7%A5%E5%B7%A5%E8%B5%84%E5%8D%87%E4%B8%80%E7%AD%89&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-02T18:07:40.297Z",
+   "lastSeen": "2026-12-02T18:07:40.297Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 2
+  },
+  {
+   "id": "mx6fuwi1-1d",
+   "title": "张雪峰公司现状曝光",
+   "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E9%9B%AA%E5%B3%B0%E5%85%AC%E5%8F%B8%E7%8E%B0%E7%8A%B6%E6%9B%9D%E5%85%89%23",
+   "tag": "热",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 2,
+     "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E9%9B%AA%E5%B3%B0%E5%85%AC%E5%8F%B8%E7%8E%B0%E7%8A%B6%E6%9B%9D%E5%85%89%23",
+     "heat": "18.5万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-02T18:07:40.297Z",
+   "lastSeen": "2026-12-02T18:07:40.297Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx6fuwi1-1e",
+   "title": "从世界范围和历史纵深看中国经济",
+   "url": "https://s.weibo.com/weibo?q=%23%E4%BB%8E%E4%B8%96%E7%95%8C%E8%8C%83%E5%9B%B4%E5%92%8C%E5%8E%86%E5%8F%B2%E7%BA%B5%E6%B7%B1%E7%9C%8B%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%23",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 3,
+     "url": "https://s.weibo.com/weibo?q=%23%E4%BB%8E%E4%B8%96%E7%95%8C%E8%8C%83%E5%9B%B4%E5%92%8C%E5%8E%86%E5%8F%B2%E7%BA%B5%E6%B7%B1%E7%9C%8B%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%23",
+     "heat": "14.9万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-02T18:07:40.297Z",
+   "lastSeen": "2026-12-02T18:07:40.297Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx6fuwi1-1f",
+   "title": "无痕",
+   "url": "https://s.weibo.com/weibo?q=%E6%97%A0%E7%97%95",
+   "tag": "热",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 4,
+     "url": "https://s.weibo.com/weibo?q=%E6%97%A0%E7%97%95",
+     "heat": "14.4万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-02T18:07:40.297Z",
+   "lastSeen": "2026-12-02T18:07:40.297Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx6fuwi1-1g",
+   "title": "巩俐张艺谋被指忘了初心",
+   "url": "https://s.weibo.com/weibo?q=%23%E5%B7%A9%E4%BF%90%E5%BC%A0%E8%89%BA%E8%B0%8B%E8%A2%AB%E6%8C%87%E5%BF%98%E4%BA%86%E5%88%9D%E5%BF%83%23",
+   "tag": "新",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 5,
+     "url": "https://s.weibo.com/weibo?q=%23%E5%B7%A9%E4%BF%90%E5%BC%A0%E8%89%BA%E8%B0%8B%E8%A2%AB%E6%8C%87%E5%BF%98%E4%BA%86%E5%88%9D%E5%BF%83%23",
+     "heat": "13.7万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-02T18:07:40.297Z",
+   "lastSeen": "2026-12-02T18:07:40.297Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx6fuwi1-1h",
+   "title": "谢娜全平台删除争议AI图",
+   "url": "https://s.weibo.com/weibo?q=%23%E8%B0%A2%E5%A8%9C%E5%85%A8%E5%B9%B3%E5%8F%B0%E5%88%A0%E9%99%A4%E4%BA%89%E8%AE%AEAI%E5%9B%BE%23",
+   "tag": "热",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 6,
+     "url": "https://s.weibo.com/weibo?q=%23%E8%B0%A2%E5%A8%9C%E5%85%A8%E5%B9%B3%E5%8F%B0%E5%88%A0%E9%99%A4%E4%BA%89%E8%AE%AEAI%E5%9B%BE%23",
+     "heat": "12.3万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-02T18:07:40.297Z",
+   "lastSeen": "2026-12-02T18:07:40.297Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx6fuwi1-1i",
+   "title": "任正非 特朗普",
+   "url": "https://s.weibo.com/weibo?q=%E4%BB%BB%E6%AD%A3%E9%9D%9E%20%E7%89%B9%E6%9C%97%E6%99%AE",
+   "tag": "热",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 7,
+     "url": "https://s.weibo.com/weibo?q=%E4%BB%BB%E6%AD%A3%E9%9D%9E%20%E7%89%B9%E6%9C%97%E6%99%AE",
+     "heat": "11.6万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-02T18:07:40.297Z",
+   "lastSeen": "2026-12-02T18:07:40.297Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx6fuwi1-1j",
+   "title": "杨超越直播唱歌掉在线人数",
+   "url": "https://s.weibo.com/weibo?q=%23%E6%9D%A8%E8%B6%85%E8%B6%8A%E7%9B%B4%E6%92%AD%E5%94%B1%E6%AD%8C%E6%8E%89%E5%9C%A8%E7%BA%BF%E4%BA%BA%E6%95%B0%23",
+   "tag": "热",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 8,
+     "url": "https://s.weibo.com/weibo?q=%23%E6%9D%A8%E8%B6%85%E8%B6%8A%E7%9B%B4%E6%92%AD%E5%94%B1%E6%AD%8C%E6%8E%89%E5%9C%A8%E7%BA%BF%E4%BA%BA%E6%95%B0%23",
+     "heat": "11.1万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-02T18:07:40.297Z",
+   "lastSeen": "2026-12-02T18:07:40.297Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx6fuwi1-1k",
+   "title": "孙颖莎发球挑战30.28度失败",
+   "url": "https://s.weibo.com/weibo?q=%E5%AD%99%E9%A2%96%E8%8E%8E%E5%8F%91%E7%90%83%E6%8C%91%E6%88%9830.28%E5%BA%A6%E5%A4%B1%E8%B4%A5",
+   "tag": "新",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 9,
+     "url": "https://s.weibo.com/weibo?q=%E5%AD%99%E9%A2%96%E8%8E%8E%E5%8F%91%E7%90%83%E6%8C%91%E6%88%9830.28%E5%BA%A6%E5%A4%B1%E8%B4%A5",
+     "heat": "10.5万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-02T18:07:40.297Z",
+   "lastSeen": "2026-12-02T18:07:40.297Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx6fuwi1-1m",
+   "title": "吃席遇到的帅哥不是正缘",
+   "url": "https://s.weibo.com/weibo?q=%23%E5%90%83%E5%B8%AD%E9%81%87%E5%88%B0%E7%9A%84%E5%B8%85%E5%93%A5%E4%B8%8D%E6%98%AF%E6%AD%A3%E7%BC%98%23",
+   "tag": "新",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 11,
+     "url": "https://s.weibo.com/weibo?q=%23%E5%90%83%E5%B8%AD%E9%81%87%E5%88%B0%E7%9A%84%E5%B8%85%E5%93%A5%E4%B8%8D%E6%98%AF%E6%AD%A3%E7%BC%98%23",
+     "heat": "9.5万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-02T18:07:40.297Z",
+   "lastSeen": "2026-12-02T18:07:40.297Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx6fuwi1-1n",
+   "title": "谁选郭士强当男篮主帅",
+   "url": "https://s.weibo.com/weibo?q=%E8%B0%81%E9%80%89%E9%83%AD%E5%A3%AB%E5%BC%BA%E5%BD%93%E7%94%B7%E7%AF%AE%E4%B8%BB%E5%B8%85",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 12,
+     "url": "https://s.weibo.com/weibo?q=%E8%B0%81%E9%80%89%E9%83%AD%E5%A3%AB%E5%BC%BA%E5%BD%93%E7%94%B7%E7%AF%AE%E4%B8%BB%E5%B8%85",
+     "heat": "9.5万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-02T18:07:40.297Z",
+   "lastSeen": "2026-12-02T18:07:40.297Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx6fuwi1-1o",
+   "title": "读懂中国关键要读懂中国共产党",
+   "url": "https://m.baidu.com/s?word=%E8%AF%BB%E6%87%82%E4%B8%AD%E5%9B%BD%E5%85%B3%E9%94%AE%E8%A6%81%E8%AF%BB%E6%87%82%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A&sa=fyb_news",
+   "tag": "置顶",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 1,
+     "url": "https://m.baidu.com/s?word=%E8%AF%BB%E6%87%82%E4%B8%AD%E5%9B%BD%E5%85%B3%E9%94%AE%E8%A6%81%E8%AF%BB%E6%87%82%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-02T18:07:40.297Z",
+   "lastSeen": "2026-12-02T18:07:40.297Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx6fuwi1-1p",
+   "title": "沈晓明被查",
+   "url": "https://m.baidu.com/s?word=%E6%B2%88%E6%99%93%E6%98%8E%E8%A2%AB%E6%9F%A5&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 3,
+     "url": "https://m.baidu.com/s?word=%E6%B2%88%E6%99%93%E6%98%8E%E8%A2%AB%E6%9F%A5&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-02T18:07:40.297Z",
+   "lastSeen": "2026-12-02T18:07:40.297Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx6fuwi1-1q",
+   "title": "这四座城承载读懂中国的时间坐标",
+   "url": "https://m.baidu.com/s?word=%E8%BF%99%E5%9B%9B%E5%BA%A7%E5%9F%8E%E6%89%BF%E8%BD%BD%E8%AF%BB%E6%87%82%E4%B8%AD%E5%9B%BD%E7%9A%84%E6%97%B6%E9%97%B4%E5%9D%90%E6%A0%87&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 4,
+     "url": "https://m.baidu.com/s?word=%E8%BF%99%E5%9B%9B%E5%BA%A7%E5%9F%8E%E6%89%BF%E8%BD%BD%E8%AF%BB%E6%87%82%E4%B8%AD%E5%9B%BD%E7%9A%84%E6%97%B6%E9%97%B4%E5%9D%90%E6%A0%87&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-02T18:07:40.297Z",
+   "lastSeen": "2026-12-02T18:07:40.297Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx6fuwi1-1r",
+   "title": "杭州女子48元租到58平廉租房",
+   "url": "https://m.baidu.com/s?word=%E6%9D%AD%E5%B7%9E%E5%A5%B3%E5%AD%9048%E5%85%83%E7%A7%9F%E5%88%B058%E5%B9%B3%E5%BB%89%E7%A7%9F%E6%88%BF&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 5,
+     "url": "https://m.baidu.com/s?word=%E6%9D%AD%E5%B7%9E%E5%A5%B3%E5%AD%9048%E5%85%83%E7%A7%9F%E5%88%B058%E5%B9%B3%E5%BB%89%E7%A7%9F%E6%88%BF&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-02T18:07:40.297Z",
+   "lastSeen": "2026-12-02T18:07:40.297Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx6fuwi1-1s",
+   "title": "50亿“诈骗”案宣判 金龙鱼：坚决不认",
+   "url": "https://m.baidu.com/s?word=50%E4%BA%BF%E2%80%9C%E8%AF%88%E9%AA%97%E2%80%9D%E6%A1%88%E5%AE%A3%E5%88%A4+%E9%87%91%E9%BE%99%E9%B1%BC%EF%BC%9A%E5%9D%9A%E5%86%B3%E4%B8%8D%E8%AE%A4&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 6,
+     "url": "https://m.baidu.com/s?word=50%E4%BA%BF%E2%80%9C%E8%AF%88%E9%AA%97%E2%80%9D%E6%A1%88%E5%AE%A3%E5%88%A4+%E9%87%91%E9%BE%99%E9%B1%BC%EF%BC%9A%E5%9D%9A%E5%86%B3%E4%B8%8D%E8%AE%A4&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-02T18:07:40.297Z",
+   "lastSeen": "2026-12-02T18:07:40.297Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx6fuwi1-1t",
+   "title": "杨毅硬刚篮协",
+   "url": "https://m.baidu.com/s?word=%E6%9D%A8%E6%AF%85%E7%A1%AC%E5%88%9A%E7%AF%AE%E5%8D%8F&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 7,
+     "url": "https://m.baidu.com/s?word=%E6%9D%A8%E6%AF%85%E7%A1%AC%E5%88%9A%E7%AF%AE%E5%8D%8F&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-02T18:07:40.297Z",
+   "lastSeen": "2026-12-02T18:07:40.297Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx6fuwi1-1u",
+   "title": "中国“机器狼群”亮相珠海航展",
+   "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%9B%BD%E2%80%9C%E6%9C%BA%E5%99%A8%E7%8B%BC%E7%BE%A4%E2%80%9D%E4%BA%AE%E7%9B%B8%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 8,
+     "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%9B%BD%E2%80%9C%E6%9C%BA%E5%99%A8%E7%8B%BC%E7%BE%A4%E2%80%9D%E4%BA%AE%E7%9B%B8%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-02T18:07:40.297Z",
+   "lastSeen": "2026-12-02T18:07:40.297Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx6fuwi1-1v",
+   "title": "国产取暖小家电在西班牙火了",
+   "url": "https://m.baidu.com/s?word=%E5%9B%BD%E4%BA%A7%E5%8F%96%E6%9A%96%E5%B0%8F%E5%AE%B6%E7%94%B5%E5%9C%A8%E8%A5%BF%E7%8F%AD%E7%89%99%E7%81%AB%E4%BA%86&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 9,
+     "url": "https://m.baidu.com/s?word=%E5%9B%BD%E4%BA%A7%E5%8F%96%E6%9A%96%E5%B0%8F%E5%AE%B6%E7%94%B5%E5%9C%A8%E8%A5%BF%E7%8F%AD%E7%89%99%E7%81%AB%E4%BA%86&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-02T18:07:40.297Z",
+   "lastSeen": "2026-12-02T18:07:40.297Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx6fuwi1-1w",
+   "title": "“谢娜盗图”引热议 摄影师致歉",
+   "url": "https://m.baidu.com/s?word=%E2%80%9C%E8%B0%A2%E5%A8%9C%E7%9B%97%E5%9B%BE%E2%80%9D%E5%BC%95%E7%83%AD%E8%AE%AE+%E6%91%84%E5%BD%B1%E5%B8%88%E8%87%B4%E6%AD%89&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 10,
+     "url": "https://m.baidu.com/s?word=%E2%80%9C%E8%B0%A2%E5%A8%9C%E7%9B%97%E5%9B%BE%E2%80%9D%E5%BC%95%E7%83%AD%E8%AE%AE+%E6%91%84%E5%BD%B1%E5%B8%88%E8%87%B4%E6%AD%89&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-02T18:07:40.297Z",
+   "lastSeen": "2026-12-02T18:07:40.297Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx6fuwi1-1x",
+   "title": "中办、国办：中小学生每天一节体育课",
+   "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%8A%9E%E3%80%81%E5%9B%BD%E5%8A%9E%EF%BC%9A%E4%B8%AD%E5%B0%8F%E5%AD%A6%E7%94%9F%E6%AF%8F%E5%A4%A9%E4%B8%80%E8%8A%82%E4%BD%93%E8%82%B2%E8%AF%BE&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 11,
+     "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%8A%9E%E3%80%81%E5%9B%BD%E5%8A%9E%EF%BC%9A%E4%B8%AD%E5%B0%8F%E5%AD%A6%E7%94%9F%E6%AF%8F%E5%A4%A9%E4%B8%80%E8%8A%82%E4%BD%93%E8%82%B2%E8%AF%BE&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-02T18:07:40.297Z",
+   "lastSeen": "2026-12-02T18:07:40.297Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx6fuwi1-1y",
+   "title": "“金沙江畔有人偷拆成昆铁路”不实",
+   "url": "https://m.baidu.com/s?word=%E2%80%9C%E9%87%91%E6%B2%99%E6%B1%9F%E7%95%94%E6%9C%89%E4%BA%BA%E5%81%B7%E6%8B%86%E6%88%90%E6%98%86%E9%93%81%E8%B7%AF%E2%80%9D%E4%B8%8D%E5%AE%9E&sa=fyb_news",
+   "sources": [
+    {
+     "id": "baidu",
+     "rank": 12,
+     "url": "https://m.baidu.com/s?word=%E2%80%9C%E9%87%91%E6%B2%99%E6%B1%9F%E7%95%94%E6%9C%89%E4%BA%BA%E5%81%B7%E6%8B%86%E6%88%90%E6%98%86%E9%93%81%E8%B7%AF%E2%80%9D%E4%B8%8D%E5%AE%9E&sa=fyb_news"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-02T18:07:40.297Z",
+   "lastSeen": "2026-12-02T18:07:40.297Z",
+   "polls": 1,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx5attjh-o",
+   "title": "前端转行干能干什么？我转行试了下（被迫）",
+   "url": "https://juejin.cn/post/7714118505072017408",
+   "sources": [
+    {
+     "id": "juejin",
+     "rank": 1,
+     "url": "https://juejin.cn/post/7714118505072017408",
+     "heat": "5452 阅读"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-01T22:59:05.549Z",
+   "lastSeen": "2026-12-03T19:50:42.663Z",
+   "polls": 3,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx5attjh-0",
+   "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+   "url": "https://www.aboutamazon.com/amazon-ergo",
+   "sources": [
+    {
+     "id": "hackernews",
+     "rank": 1,
+     "url": "https://www.aboutamazon.com/amazon-ergo",
+     "heat": "1729 points"
+    }
+   ],
+   "image": "https://assets.aboutamazon.com/dims4/default/2949f79/2147483647/strip/true/crop/2000x1000+0+63/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F06%2F6f%2Ff4da98dd4557afc36ebf304929a7%2Fergo-hyphen.jpg",
+   "imageChecked": true,
+   "firstSeen": "2026-12-01T22:59:05.549Z",
+   "lastSeen": "2026-12-02T18:07:40.297Z",
+   "polls": 2,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx5attjh-1",
+   "title": "Cryptopocalypse",
+   "url": "https://www.argmin.net/p/cryptopocalypse",
+   "sources": [
+    {
+     "id": "hackernews",
+     "rank": 2,
+     "url": "https://www.argmin.net/p/cryptopocalypse",
+     "heat": "735 points"
+    }
+   ],
+   "image": "https://substackcdn.com/image/fetch/$s_!tXrc!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffeacda57-ab01-45a1-ac7b-ef05db0a9884_840x600.jpeg",
+   "imageChecked": true,
+   "firstSeen": "2026-12-01T22:59:05.549Z",
+   "lastSeen": "2026-12-02T18:07:40.297Z",
+   "polls": 2,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx5attjh-4",
+   "title": "Ty 1.0: Fast Python type checker and language server",
+   "url": "https://astral.sh/blog/ty-1.0",
+   "sources": [
+    {
+     "id": "hackernews",
+     "rank": 3,
+     "url": "https://astral.sh/blog/ty-1.0",
+     "heat": "695 points"
+    }
+   ],
+   "image": "https://astral.sh/static/OpenGraph/ty.png",
+   "imageChecked": true,
+   "firstSeen": "2026-12-01T22:59:05.549Z",
+   "lastSeen": "2026-12-02T18:07:40.297Z",
+   "polls": 2,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx5attjh-8",
+   "title": "Advent of Code 2026",
+   "url": "https://adventofcode.com/",
+   "sources": [
+    {
+     "id": "hackernews",
+     "rank": 4,
+     "url": "https://adventofcode.com/",
+     "heat": "675 points"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-01T22:59:05.549Z",
+   "lastSeen": "2026-12-02T18:07:40.297Z",
+   "polls": 2,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx5attjh-s",
+   "title": "2026 年了，jQuery 真的该死了吗？",
+   "url": "https://juejin.cn/post/7713867505236508706",
+   "sources": [
+    {
+     "id": "juejin",
+     "rank": 3,
+     "url": "https://juejin.cn/post/7713867505236508706",
+     "heat": "1318 阅读"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-01T22:59:05.549Z",
+   "lastSeen": "2026-12-02T18:07:40.297Z",
+   "polls": 2,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx5attjh-v",
+   "title": "🔥🔥都 2026 年底了，你还没搞懂 Harness 到底是什么？",
+   "url": "https://juejin.cn/post/7713421043817349154",
+   "sources": [
+    {
+     "id": "juejin",
+     "rank": 5,
+     "url": "https://juejin.cn/post/7713421043817349154",
+     "heat": "1056 阅读"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-01T22:59:05.549Z",
+   "lastSeen": "2026-12-02T18:07:40.297Z",
+   "polls": 2,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx5attjh-w",
+   "title": "DTO、VO、PO 到底要不要拆？这场 Java 分层之争，今天一次讲透",
+   "url": "https://juejin.cn/post/7713201438894899241",
+   "sources": [
+    {
+     "id": "juejin",
+     "rank": 7,
+     "url": "https://juejin.cn/post/7713201438894899241",
+     "heat": "587 阅读"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-01T22:59:05.549Z",
+   "lastSeen": "2026-12-02T18:07:40.297Z",
+   "polls": 2,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx5attjh-y",
+   "title": "【Electron 实战】把桌面端空载内存从 500MB 压到 163MB：WebView 休眠与 esbuild 瘦身实录",
+   "url": "https://juejin.cn/post/7713443332769005622",
+   "sources": [
+    {
+     "id": "juejin",
+     "rank": 9,
+     "url": "https://juejin.cn/post/7713443332769005622",
+     "heat": "632 阅读"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-01T22:59:05.549Z",
+   "lastSeen": "2026-12-02T18:07:40.297Z",
+   "polls": 2,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx46bkfx-q",
+   "title": "绝了，WorkBuddy 可以打通微信了",
+   "url": "https://juejin.cn/post/7713751446173106191",
+   "sources": [
+    {
+     "id": "juejin",
+     "rank": 2,
+     "url": "https://juejin.cn/post/7713751446173106191",
+     "heat": "2156 阅读"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-12-01T04:05:09.309Z",
+   "lastSeen": "2026-12-02T18:07:40.297Z",
+   "polls": 3,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx3a6pug-u",
+   "title": "前端到底要不要写单元测试？",
+   "url": "https://juejin.cn/post/7713524581605654591",
+   "sources": [
+    {
+     "id": "juejin",
+     "rank": 4,
+     "url": "https://juejin.cn/post/7713524581605654591",
+     "heat": "1180 阅读"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-11-30T13:05:35.320Z",
+   "lastSeen": "2026-12-02T18:07:40.297Z",
+   "polls": 4,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx3a6pug-t",
+   "title": "站起来，Flutter 要支持真正的 3D Texture 了",
+   "url": "https://juejin.cn/post/7713272719231959076",
+   "sources": [
+    {
+     "id": "juejin",
+     "rank": 6,
+     "url": "https://juejin.cn/post/7713272719231959076",
+     "heat": "971 阅读"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-11-30T13:05:35.320Z",
+   "lastSeen": "2026-12-02T18:07:40.297Z",
+   "polls": 4,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx2niw0n-1h",
+   "title": "顾居居晒青稚白小纯夏决数据",
+   "url": "https://s.weibo.com/weibo?q=%E9%A1%BE%E5%B1%85%E5%B1%85%E6%99%92%E9%9D%92%E7%A8%9A%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%A4%8F%E5%86%B3%E6%95%B0%E6%8D%AE",
+   "sources": [
+    {
+     "id": "weibo",
+     "rank": 2,
+     "url": "https://s.weibo.com/weibo?q=%E9%A1%BE%E5%B1%85%E5%B1%85%E6%99%92%E9%9D%92%E7%A8%9A%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%A4%8F%E5%86%B3%E6%95%B0%E6%8D%AE",
+     "heat": "8.0万"
+    }
+   ],
+   "imageChecked": false,
+   "firstSeen": "2026-11-30T02:31:12.023Z",
+   "lastSeen": "2026-12-03T19:50:42.663Z",
+   "polls": 3,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx1t97hd-l",
+   "title": "mvanhorn / last30days-skill",
+   "url": "https://github.com/mvanhorn/last30days-skill",
+   "blurb": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+   "tag": "Python",
+   "sources": [
+    {
+     "id": "github",
+     "rank": 10,
+     "url": "https://github.com/mvanhorn/last30days-skill",
+     "heat": "689 stars today"
+    }
+   ],
+   "image": "https://opengraph.githubassets.com/f9d290af7d69782d5e90b20fc1d75a8d663ab555ea7407247000d8da5bbd477f/mvanhorn/last30days-skill",
+   "imageChecked": true,
+   "firstSeen": "2026-11-29T12:23:51.841Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 9,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mx0lj5a8-c",
+   "title": "elementalsouls / Claude-BugHunter",
+   "url": "https://github.com/elementalsouls/Claude-BugHunter",
+   "blurb": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulne",
+   "tag": "Python",
+   "sources": [
+    {
+     "id": "github",
+     "rank": 1,
+     "url": "https://github.com/elementalsouls/Claude-BugHunter",
+     "heat": "1,422 stars today"
+    }
+   ],
+   "image": "https://repository-images.githubusercontent.com/1229774092/93703d75-077c-4a14-b580-e2374741fe3d",
+   "imageChecked": true,
+   "firstSeen": "2026-11-28T15:59:52.448Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 12,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mwzmj9mc-f",
+   "title": "jingyaogong / minimind",
+   "url": "https://github.com/jingyaogong/minimind",
+   "blurb": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+   "tag": "Python",
+   "sources": [
+    {
+     "id": "github",
+     "rank": 4,
+     "url": "https://github.com/jingyaogong/minimind",
+     "heat": "513 stars today"
+    }
+   ],
+   "image": "https://opengraph.githubassets.com/2450047666f13f8027688a64ee37437ae2d39f31fd427b08fa0b2202fcfa0606/jingyaogong/minimind",
+   "imageChecked": true,
+   "firstSeen": "2026-11-27T23:40:11.508Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 14,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mwzmj9mc-h",
+   "title": "firecrawl / firecrawl",
+   "url": "https://github.com/firecrawl/firecrawl",
+   "blurb": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+   "tag": "TypeScript",
+   "sources": [
+    {
+     "id": "github",
+     "rank": 6,
+     "url": "https://github.com/firecrawl/firecrawl",
+     "heat": "966 stars today"
+    }
+   ],
+   "image": "https://repository-images.githubusercontent.com/787076358/f9616c09-3701-41ef-b5a6-fdf912ffb15b",
+   "imageChecked": true,
+   "firstSeen": "2026-11-27T23:40:11.508Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 14,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mwzmj9mc-j",
+   "title": "openvinotoolkit / openvino",
+   "url": "https://github.com/openvinotoolkit/openvino",
+   "blurb": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+   "tag": "C++",
+   "sources": [
+    {
+     "id": "github",
+     "rank": 8,
+     "url": "https://github.com/openvinotoolkit/openvino",
+     "heat": "126 stars today"
+    }
+   ],
+   "image": "https://opengraph.githubassets.com/072dd6f30c4670c0ade919bcbf8b954784dded21cce1c41bc032386c0957a693/openvinotoolkit/openvino",
+   "imageChecked": true,
+   "firstSeen": "2026-11-27T23:40:11.508Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 14,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mwzmj9mc-k",
+   "title": "cathrynlavery / diagram-design",
+   "url": "https://github.com/cathrynlavery/diagram-design",
+   "blurb": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. ",
+   "tag": "HTML",
+   "sources": [
+    {
+     "id": "github",
+     "rank": 9,
+     "url": "https://github.com/cathrynlavery/diagram-design",
+     "heat": "759 stars today"
+    }
+   ],
+   "image": "https://opengraph.githubassets.com/45ff17bdcd002064fdf1d2ecfa32479bc40cead0de2aaf152ebda5935469c3da/cathrynlavery/diagram-design",
+   "imageChecked": true,
+   "firstSeen": "2026-11-27T23:40:11.508Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 14,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mwzmj9mc-n",
+   "title": "mjmirza / app-store-compliance",
+   "url": "https://github.com/mjmirza/app-store-compliance",
+   "blurb": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and",
+   "tag": "Shell",
+   "sources": [
+    {
+     "id": "github",
+     "rank": 12,
+     "url": "https://github.com/mjmirza/app-store-compliance",
+     "heat": "402 stars today"
+    }
+   ],
+   "image": "https://opengraph.githubassets.com/fcb0e88e3ec843c9c9ca95b6f4909b4fdf0a1b2a91714ac89e78c529856bfd90/mjmirza/app-store-compliance",
+   "imageChecked": true,
+   "firstSeen": "2026-11-27T23:40:11.508Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 14,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mwz4y1mw-g",
+   "title": "cursor / plugins",
+   "url": "https://github.com/cursor/plugins",
+   "blurb": "Cursor plugin specification and official plugins",
+   "tag": "TypeScript",
+   "sources": [
+    {
+     "id": "github",
+     "rank": 9,
+     "url": "https://github.com/cursor/plugins",
+     "heat": "279 stars today"
+    }
+   ],
+   "image": "https://avatars.githubusercontent.com/u/126759922?s=400&amp;v=4",
+   "imageChecked": true,
+   "firstSeen": "2026-11-27T15:27:47.912Z",
+   "lastSeen": "2026-12-05T10:30:46.464Z",
+   "polls": 18,
+   "heat": 22,
+   "previousHeat": 21,
+   "peakSources": 1
+  },
+  {
+   "id": "mwz4y1mw-d",
+   "title": "obra / superpowers",
+   "url": "https://github.com/obra/superpowers",
+   "blurb": "An agentic skills framework & software development methodology that works.",
+   "tag": "Shell",
+   "sources": [
+    {
+     "id": "github",
+     "rank": 2,
+     "url": "https://github.com/obra/superpowers",
+     "heat": "904 stars today"
+    }
+   ],
+   "image": "https://opengraph.githubassets.com/cdf9abea3ab164b1ce7dba54f1cd676fe1107f32b07b1e9dfca38f0b1e1aeb46/obra/superpowers",
+   "imageChecked": true,
+   "firstSeen": "2026-11-27T15:27:47.912Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 15,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mwz4y1mw-e",
+   "title": "HKUDS / CLI-Anything",
+   "url": "https://github.com/HKUDS/CLI-Anything",
+   "blurb": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+   "tag": "Python",
+   "sources": [
+    {
+     "id": "github",
+     "rank": 3,
+     "url": "https://github.com/HKUDS/CLI-Anything",
+     "heat": "585 stars today"
+    }
+   ],
+   "image": "https://opengraph.githubassets.com/379cc53743104d2ba78bf1a1b3c09eeee7ac2bce0a2b08fd85d07da32ccf6dee/HKUDS/CLI-Anything",
+   "imageChecked": true,
+   "firstSeen": "2026-11-27T15:27:47.912Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 15,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mwz4y1mw-i",
+   "title": "nginx / nginx",
+   "url": "https://github.com/nginx/nginx",
+   "blurb": "The official NGINX Open Source repository.",
+   "tag": "C",
+   "sources": [
+    {
+     "id": "github",
+     "rank": 7,
+     "url": "https://github.com/nginx/nginx",
+     "heat": "119 stars today"
+    }
+   ],
+   "image": "https://opengraph.githubassets.com/9be1852250d7c7c620be9dd244d4a8158563b2af5f8705636116aa6a94194b73/nginx/nginx",
+   "imageChecked": true,
+   "firstSeen": "2026-11-27T15:27:47.912Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 15,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  },
+  {
+   "id": "mwz4y1mw-m",
+   "title": "google-labs-code / stitch-skills",
+   "url": "https://github.com/google-labs-code/stitch-skills",
+   "blurb": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents s",
+   "tag": "TypeScript",
+   "sources": [
+    {
+     "id": "github",
+     "rank": 11,
+     "url": "https://github.com/google-labs-code/stitch-skills",
+     "heat": "490 stars today"
+    }
+   ],
+   "image": "https://opengraph.githubassets.com/41fbdc55441b8da089fcd9f11b5e89d1cefe17ffab1a42d104bc1901afd2c896/google-labs-code/stitch-skills",
+   "imageChecked": true,
+   "firstSeen": "2026-11-27T15:27:47.912Z",
+   "lastSeen": "2026-12-04T10:07:49.214Z",
+   "polls": 15,
+   "heat": 0,
+   "previousHeat": 0,
+   "peakSources": 1
+  }
+ ]
+}
