@@ -60,6 +60,7 @@ npx wrangler deploy --autoconfig=false  # 上传 Worker 并挂载 routes
 - 已启用 Cloudflare Images（`IMAGES` 绑定，`next/image` 依赖它做缩放）
 - Workers AI（`AI` 绑定，Google Translate 被限流时接手翻译）
 - 已创建 R2 桶 `kinda-info-cache`（`NEXT_INC_CACHE_R2_BUCKET` 绑定，承载 ISR 与 `/hot` 的 600 秒缓存）
+- 已配置 `NEXT_CACHE_DO_QUEUE`（`DOQueueHandler`，`wrangler.jsonc` 的 `durable_objects` 与 `migrations`）。ISR 的定时重验证必须经由这个队列；缺失时适配器抛出 `Dummy queue is not implemented`，页面会一直停留在构建时渲染的那一版
 - `kinda.info` 在同一个账号下，且 apex / www 的 DNS 记录是「已代理」，routes 才能挂载
 
 `pnpm build` 仍是纯 Next.js 构建，用于本地检查；部署务必先 `opennextjs-cloudflare build`，否则 `.open-next/` 不会更新。
@@ -80,4 +81,6 @@ npx wrangler deploy --autoconfig=false  # 上传 Worker 并挂载 routes
 
 ## 热点快照
 
-`/hot` 的数据由 GitHub Actions（`.github/workflows/hot-snapshot.yml`）每半小时抓取一次，提交到 `hot-data` 分支；页面读取该分支，自身不轮询六个来源。
+`/hot` 的数据由 GitHub Actions（`.github/workflows/hot-snapshot.yml`）抓取并提交到 `hot-data` 分支；页面读取该分支，自身不轮询六个来源。工作流声明的是每 30 分钟一次，但 GitHub 的 `schedule` 触发器是尽力而为，实测每天只触发约 4–6 次，所以数据通常有几小时延迟；要更细的节奏应换成 Cloudflare Cron Trigger。
+
+页面声明 `revalidate = 600`，靠 `NEXT_CACHE_DO_QUEUE` 这个 Durable Object 队列做定时重验证。只配 R2 增量缓存而不配队列时，重验证会失败且只在 Worker 日志里留下 `Dummy queue is not implemented`，页面内容不会更新。
